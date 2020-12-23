@@ -10,6 +10,7 @@ customers - This table holds base information for each customer. 1 row per custo
 trunk_groups_customer - This table hold base information for each customer trunk group. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_trunk_groups_customer.txt)<br>
 trunks_customer - This table holds base information for each trunk assigned to a customer trunk group. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_trunks_customer.txt)
 decks_customer - This table holds the deck header information for customers. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_decks_customer.txt)<br>
-deck_term_prefix_customer - This table holds the customer deck entries. It is only required if using Rain Man for rating or dipping customer rates during routing. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_deck_term_prefix_customer.txt)
+deck_term_prefix_customer - This table holds the customer deck entries. It is only required if using Rain Man for rating or dipping customer rates during routing. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_deck_term_prefix_customer.txt)<br>
+decks_apply_customer - This table is used to control what date various decks get applied to customer trunk groups. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_decks_apply_customer.txt)<br>
 ### CDR Tables
 cdr_customer - This table is used to bulk ingest customer CDR into the platform. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_cdr_customer.txt)<br>
