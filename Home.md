@@ -5,4 +5,5 @@ Rain Man is a Postgres-based analytics engine that ingests raw CDR to product me
 
 [Installation Steps](https://github.com/rainmandata/networkanalytics-voice/wiki/Installation)<br>
 [Tables](https://github.com/rainmandata/networkanalytics-voice/wiki/Tables)<br>
-[Views](https://github.com/rainmandata/networkanalytics-voice/wiki/Views)
+[Views](https://github.com/rainmandata/networkanalytics-voice/wiki/Views)<br>
+[Materialized Views](https://github.com/rainmandata/networkanalytics-voice/wiki/Materialized-Views)
