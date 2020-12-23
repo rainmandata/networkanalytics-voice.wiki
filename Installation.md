@@ -1,4 +1,6 @@
-This document assumes you have already deployed a server and have installed Postgres. 
+This document assumes you have already deployed a server and have installed Postgres and that you have a working knowledge of Postgres.
+
+Note: In the future, we will provide a docker image for easy deployment.
 
 1. Download the files from the [main repo](https://github.com/rainmandata/networkanalytics-voice). 
 2. Create a database on your Postgres instance. Keep it simple. Call it "rain_man". We love our name in lights.
