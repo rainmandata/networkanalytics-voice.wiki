@@ -6,3 +6,4 @@ Note: In the future, we will provide a docker image for easy deployment.
 2. Create a database on your Postgres instance. Keep it simple. Call it "rain_man". We love our name in lights.
 3. Install/execute all files with prefix "tbl" from the main branch on your new database. These are your base tables for which all other objects depend.
 4. Load the data for the customer and carrier relationships. [Here](https://github.com/rainmandata/networkanalytics-voice/wiki/Data-Relationships)
+1. Install/execute all files with prefix "vw" from the main branch on your new database. [View Descriptions](https://github.com/rainmandata/networkanalytics-voice/wiki/Views)
