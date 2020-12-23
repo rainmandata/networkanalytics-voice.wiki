@@ -9,5 +9,6 @@ OR<br>
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_tg_rates_customer; --Use this command to refresh customer rates daily (overnight). The view will not be empty during the refresh but it will take longer to run than the option above.
 
 ### On Demand
-REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_deck_term_prefix_customer; --Use this command to refresh customer rates mid-day without emptying the view during the refresh.<br>
-REFRESH MATERIALIZED VIEW CONCURRENTLY mv_tg_rates_customer; --Use this command to refresh customer rates mid-day without emptying the view during the refresh.<br>
+Run these 2 commands if customer rates need to change mid-day. i.e. an immediately effective deck.
+REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_deck_term_prefix_customer;<br>
+REFRESH MATERIALIZED VIEW CONCURRENTLY mv_tg_rates_customer;<br>
