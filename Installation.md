@@ -1,4 +1,4 @@
-This document assumes you have already deployed a server and have installed Postgres and that you have a working knowledge of Postgres.
+This document assumes you have already deployed a server, installed Postgres and that you have a working knowledge of Postgres.
 
 Note: In the future, we will provide a docker image for easy deployment.
 
