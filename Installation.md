@@ -1,5 +1,5 @@
 This document assumes you have already deployed a server and have installed Postgres. 
 
-1. Download the files from the main repo. 
+1. Download the files from the [main repo](https://github.com/rainmandata/networkanalytics-voice). 
 2. Create a database on your Postgres instance.
 3. Install/execute all files with prefix "tbl" from the main branch. These are your base tables for which all other objects depend.
