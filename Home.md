@@ -4,4 +4,4 @@ Welcome to the networkanalytics-voice wiki!
 Rain Man is a Postgres-based analytics engine that ingests raw CDR to product meaningful statistics for Network Engineers to identify issues on their voice networks.
 
 # Installation
-
+[Installation Steps](https://github.com/rainmandata/networkanalytics-voice/wiki/Installation)
