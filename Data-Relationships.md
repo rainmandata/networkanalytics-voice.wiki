@@ -1,0 +1,1 @@
+Most of the data entities in the platform have multiple tables joined together to create the entire entity. See the links below explaining how to create each.
