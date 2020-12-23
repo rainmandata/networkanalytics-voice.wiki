@@ -1,1 +1,2 @@
-Below is a description of each view in the platform.
+Below is a description of each view in the platform.<p>
+vw_current_tg_deck_carrier - This view will return the current deck assigned to each carrier trunk group. [View Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/vw_current_tg_deck_carrier.txt)
