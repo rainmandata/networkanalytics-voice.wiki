@@ -3,3 +3,4 @@ This document assumes you have already deployed a server and have installed Post
 1. Download the files from the [main repo](https://github.com/rainmandata/networkanalytics-voice). 
 2. Create a database on your Postgres instance. Keep is simple. Call it "rain_man". We love our name in lights.
 3. Install/execute all files with prefix "tbl" from the main branch. These are your base tables for which all other objects depend.
+4. Load the data for the customer and carrier relationships. [Here](https://github.com/rainmandata/networkanalytics-voice/wiki/Data-Relationships)
