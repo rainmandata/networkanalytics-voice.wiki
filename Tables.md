@@ -6,5 +6,6 @@ deck_term_prefix_carrier - This table holds the carrier deck entries. It is only
 decks_apply_carrier - This table is used to control what date various decks get applied to carrier trunk groups. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_decks_apply_carrier.txt)<br>
 ### Customer Tables
 customers - This table holds base information for each customer. 1 row per customer. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_customers.txt)<br>
+trunk_groups_customer - This table hold base information for each customer trunk group. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_trunk_groups_customer.txt)
 ### CDR Tables
 cdr_customer - This table is used to bulk ingest customer CDR into the platform. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_cdr_customer.txt)<br>
