@@ -1,0 +1,1 @@
+Below is a description of each view in the platform.
