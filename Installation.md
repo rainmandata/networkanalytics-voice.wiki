@@ -2,4 +2,4 @@ This document assumes you have already deployed a server and have installed Post
 
 1. Download the files from the main repo. 
 2. Create a database on your Postgres instance.
-3. Install all files with prefix "tbl" from the main branch. These are you base table for which all other objects depend.
+3. Install/execute all files with prefix "tbl" from the main branch. These are you base table for which all other objects depend.
