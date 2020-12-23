@@ -1,0 +1,1 @@
+Materialized Views are a hybrid between a table and a view. They are basically a view that is materialized into a table for quicker lookups and opportunities to optimize with indices, unlike a normal view. We use them for larger record sets that require fast lookup or bulk pre-processing.
