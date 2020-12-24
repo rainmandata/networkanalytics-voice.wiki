@@ -5,4 +5,7 @@ This LCR Routing module returns LCR-based routing rules using carrier rates comb
 1. Build the customer using these steps. [Build a Customer](https://github.com/rainmandata/networkanalytics-voice/wiki/Relationship-*-Build-a-Customer)
 1. Build the initial record sets using these commands.<br>
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_deck_term_prefix_carrier;<br>
-REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_routing_rules;<br>
+REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_routing_rules;<p>
+**Implementation Scenario 1 - Cache Load**<br>
+In the interest of scalability and dipping speed we would recommend loading a sorted key set into cache server cluster like REDIS.<br>
+
