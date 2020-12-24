@@ -3,3 +3,4 @@ This page is a list of features we think are cool and intend to develop. Feature
 **Super-slick Dashboard** - As it turns out, programmers that can develop truly nice graphical dashboards are rare and super-expensive to hire. Rain Man is currently an unfunded project so the initial release will just be using a hosted graphical/charting service. Stay-tuned for updates on this.<p>
 **Capacity Graphing** - Addition of CPS and Port graphing network-wide, by switch, by customer, by customer trunk group, by customer trunk, by vendor, by vendor trunk group and by vendor trunk.<p>
 **Fraud Detection**<p>
+**RVM (Ringless VoiceMail) Detection**<p>
