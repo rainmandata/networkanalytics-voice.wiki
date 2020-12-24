@@ -155,3 +155,16 @@ This page describes the various customer statistics and what levels they are bro
 * Cost
 * Profit
 <p>
+
+**Per Destination CLLI "Silly" **<br>
+* Attempts
+* Completions
+* ASR (Answer Seizure Ratio)
+* Raw Duration
+* Billed Duration
+* ACD/ALOC (Average Call Duration)
+* SDR (Short Duration Ratio)
+* Revenue
+* Cost
+* Profit
+<p>
