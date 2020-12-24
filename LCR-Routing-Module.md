@@ -2,3 +2,4 @@ This LCR Routing module returns LCR-based routing rules using carrier rates comb
 
 **Steps**<br>
 1. Build your carriers using these steps. [Building Carriers](https://github.com/rainmandata/networkanalytics-voice/wiki/Relationship-*-Build-a-Carrier)
+1. Build the customer using these steps. [Build a Customer](https://github.com/rainmandata/networkanalytics-voice/wiki/Relationship-*-Build-a-Customer)
