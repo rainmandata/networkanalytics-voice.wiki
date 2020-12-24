@@ -43,6 +43,13 @@ This page describes the various customer statistics and what levels they are bro
 * Ring Time
 <p>
 
+**Per Customer Trunk Group / Routing Prefix**<br>
+* Attempts
+* Completions
+* ASR (Answer Seizure Ratio)
+* LCR Depth
+<p>
+
 **Per Customer Signal IP**<br>
 * Attempts
 * Completions
