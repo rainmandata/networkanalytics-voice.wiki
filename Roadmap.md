@@ -7,3 +7,4 @@ This page is a list of features we think are cool and intend to develop. Feature
 **Time-series Partitioning** - This will provide more efficient data archival.<p>
 **Performance-based Customer Decks** - Detect codes/juris in the customer deck that don't perform well and optimize the deck accordingly.<p>
 **Performance-based Carrier Decks** - Detect codes/juris in the carrier deck that don't perform well and optimize the deck accordingly. No sense in burning off valuable carrier capacity to codes/juris they don't perform well on.<p>
+**404/Disconnected Number Detection** - Detect disconnected numbers in CDR and use to create a bad number record set for pre-filtering.<p>
