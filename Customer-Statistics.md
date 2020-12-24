@@ -1,5 +1,5 @@
 This page describes the various customer statistics and what levels they are broken down at.<p>
-**Per Customer**<br>
+**Network-wide**<br>
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
@@ -16,6 +16,22 @@ This page describes the various customer statistics and what levels they are bro
 * 404%
 * 486%
 * 487%
+* All other SIP codes
 * LCR Depth
 <p>
 
+
+**Per ANI**<br>
+* Attempts
+* Completions
+* ASR (Answer Seizure Ratio)
+* Raw Duration
+* Billed Duration
+* ACD/ALOC (Average Call Duration)
+* SDR (Short Duration Ratio)
+* Revenue
+* 404% (Determine if 404 filtering required)
+* 486% (Determine if ANI is being carrier-blocked)
+* 487%
+* LCR Depth
+<p>
