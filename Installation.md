@@ -10,4 +10,5 @@ Note: In the future, we will provide a docker image for easy deployment.
 1. Install/execute all files with prefix "mv" from the main branch onto your new database. These are materialized views for larger record sets. [Materialized View Descriptions](https://github.com/rainmandata/networkanalytics-voice/wiki/Materialized-Views)
 1. Build your carriers. [Steps](https://github.com/rainmandata/networkanalytics-voice/wiki/Build-a-Carrier)
 1. Build your customers. [Steps](https://github.com/rainmandata/networkanalytics-voice/wiki/Build-a-Customer)
+1. Feed your customer CDR and carrier CDR into our ingestion tables.
 1. Schedule the [maintenance](https://github.com/rainmandata/networkanalytics-voice/wiki/Maintenance) jobs.
