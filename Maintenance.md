@@ -24,4 +24,8 @@ REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_routing_rules; --Use this comman
 **Event - Immediate Customer Rate Change**<br>
 Run these 2 commands if customer rates need to change mid-day. i.e. an immediately effective deck.<br>
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_deck_term_prefix_customer;<br>
-REFRESH MATERIALIZED VIEW CONCURRENTLY mv_tg_rates_customer;<br>
+REFRESH MATERIALIZED VIEW CONCURRENTLY mv_tg_rates_customer;<p>
+**Event - Immediate Carrier Rate Change**<br>
+Run these 2 commands if carrier rates need to change mid-day. i.e. an immediately effective deck.<br>
+REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_deck_term_prefix_carrier;<br>
+REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_routing_rules;<br>
