@@ -11,6 +11,7 @@ REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_deck_term_prefix_customer; --Use
 REFRESH MATERIALIZED VIEW mv_tg_rates_customer; --Use this command to refresh customer rates daily (overnight). The view will be empty during the refresh.<br>
 OR<br>
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_tg_rates_customer; --Use this command to refresh customer rates daily (overnight). The view will not be empty during the refresh but it will take longer to run than the option above.<p>
+**mv_redis_deck_term_prefix_carrier**<br>
 REFRESH MATERIALIZED VIEW mv_redis_deck_term_prefix_carrier; --Use this command to refresh carrier rates daily (overnight). The view will be empty during the refresh.<br>
 OR <br>
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_deck_term_prefix_carrier; --Use this command to refresh customer rates daily (overnight). The view will not be empty during the refresh but it will take longer to run than the option above.<p>
