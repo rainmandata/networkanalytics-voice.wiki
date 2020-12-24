@@ -13,7 +13,8 @@ Execute the following query to return routing rules for a specific customer trun
 Load the returned set as a sorted key into your cache cluster.<p>
 The cache can now be dipped using the customer trunk group ID / prefix to return sorted routing options. <br>
 Example: Customer Trunk Group '123' calling prefix '1412440' would be dipped using sorted set key of '123_1412440'.<br>
-The values return will be all routing options for that trunk group / prefix. The value will have jurisdiction / carrier trunk group / rate delimited by "_". <br>Example value: "A_512_0.0007260000"
+The values return will be all routing options for that trunk group / prefix. The value will have jurisdiction / carrier trunk group / rate delimited by "_". <br>Example value: "A_512_0.0007260000". Note: There will be multiple values returned. 1 for each routing option.<p>
+
 
 
 
