@@ -4,3 +4,4 @@ This page is a list of features we think are cool and intend to develop. Feature
 **Capacity Graphing** - Addition of CPS and Port graphing network-wide, by switch, by customer, by customer trunk group, by customer trunk, by vendor, by vendor trunk group and by vendor trunk.<p>
 **Fraud Detection**<p>
 **RVM (Ringless VoiceMail) Detection**<p>
+**Time-series Partitioning** - This will provide more efficient data archival.<p>
