@@ -20,6 +20,22 @@ This page describes the various customer statistics and what levels they are bro
 * LCR Depth
 <p>
 
+**Per SwitchID (your ingress signal device)**<br>
+* Attempts
+* Completions
+* ASR (Answer Seizure Ratio)
+* Raw Duration
+* Billed Duration
+* ACD/ALOC (Average Call Duration)
+* SDR (Short Duration Ratio)
+* Revenue
+* Cost
+* Profit
+* 404%
+* 486%
+* 487%
+* All other SIP codes
+<p>
 
 **Per ANI**<br>
 * Attempts
