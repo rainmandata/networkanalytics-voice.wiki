@@ -11,7 +11,9 @@ In the interest of scalability and dipping speed we would recommend loading a so
 Execute the following query to return routing rules for a specific customer trunk group.<br>
 `select sorted_set_key, value, key_order from mv_redis_routing_rules where tg_id_customer = '123' order by sorted_set_key, key_order`<br>
 Load the returned set as a sorted key into your cache cluster.<br>
-The cache can now be dipped using the customer trunk group ID / prefix to return sorted routing options. Example Customer Trunk Group '123' calling prefix '1412440' would be dipped using sorted set key of '123_1412440'.<br>
+The cache can now be dipped using the customer trunk group ID / prefix to return sorted routing options. <br>
+Example Customer Trunk Group '123' calling prefix '1412440' would be dipped using sorted set key of '123_1412440'.<br>
+The values return will be all routing options for that trunk group / prefix. The value will have jurisdiction / carrier trunk group / rate delimited by "_". Example value: "A_512_0.0007260000"
 
 
 
