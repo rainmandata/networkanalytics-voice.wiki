@@ -3,6 +3,6 @@ This LCR Routing module returns LCR-based routing rules using carrier rates comb
 **Steps**<br>
 1. Build your carriers using these steps. [Building Carriers](https://github.com/rainmandata/networkanalytics-voice/wiki/Relationship-*-Build-a-Carrier)
 1. Build the customer using these steps. [Build a Customer](https://github.com/rainmandata/networkanalytics-voice/wiki/Relationship-*-Build-a-Customer)
-1. Build the initial record set using these commands.<br>
+1. Build the initial record sets using these commands.<br>
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_deck_term_prefix_carrier;<br>
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_routing_rules;<br>
