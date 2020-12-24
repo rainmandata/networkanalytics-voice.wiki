@@ -1,10 +1,10 @@
 ### Carrier Tables
-carriers - This table holds base carrier information. 1 row per carrier. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_carriers.txt)<br>
-trunk_groups_carrier - This table holds the base information for each trunk group on a carrier. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_trunk_groups_carrier.txt)<br>
-trunks_carrier - This table holds base information for each trunk assigned to a carrier trunk group. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_trunks_carrier.txt)<br>
-decks_carrier - This table holds the deck header information for customers. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_decks_carrier.txt)<br>
-deck_term_prefix_carrier - This table holds the carrier deck entries. It is only required if using Rain Man for rating or LCR Instructions. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_deck_term_prefix_carrier.txt)<br>
-decks_apply_carrier - This table is used to control what date various decks get applied to carrier trunk groups. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_decks_apply_carrier.txt)<br>
+**carriers** - This table holds base carrier information. 1 row per carrier. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_carriers.txt)<br>
+**trunk_groups_carrier** - This table holds the base information for each trunk group on a carrier. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_trunk_groups_carrier.txt)<br>
+**trunks_carrier** - This table holds base information for each trunk assigned to a carrier trunk group. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_trunks_carrier.txt)<br>
+**decks_carrier** - This table holds the deck header information for customers. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_decks_carrier.txt)<br>
+**deck_term_prefix_carrier** - This table holds the carrier deck entries. It is only required if using Rain Man for rating or LCR Instructions. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_deck_term_prefix_carrier.txt)<br>
+**decks_apply_carrier** - This table is used to control what date various decks get applied to carrier trunk groups. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_decks_apply_carrier.txt)<br>
 ### Customer Tables
 customers - This table holds base information for each customer. 1 row per customer. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_customers.txt)<br>
 trunk_groups_customer - This table hold base information for each customer trunk group. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_trunk_groups_customer.txt)<br>
