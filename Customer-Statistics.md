@@ -20,6 +20,29 @@ This page describes the various customer statistics and what levels they are bro
 * LCR Depth
 <p>
 
+**Per Customer Trunk Group**<br>
+* Attempts
+* Completions
+* ASR (Answer Seizure Ratio)
+* ANI Cardinality Ratio
+* DNIS Cardinality Ratio
+* Ringless VoiceMail Ratio
+* Raw Duration
+* Billed Duration
+* ACD/ALOC (Average Call Duration)
+* SDR (Short Duration Ratio)
+* Revenue
+* Cost
+* Profit
+* 404%
+* 486%
+* 487%
+* All other SIP codes
+* LCR Depth
+* Capacity Limitation
+* Ring Time
+<p>
+
 **Per Customer Signal IP**<br>
 * Attempts
 * Completions
