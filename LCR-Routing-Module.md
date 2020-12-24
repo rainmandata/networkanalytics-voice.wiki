@@ -7,5 +7,8 @@ This LCR Routing module returns LCR-based routing rules using carrier rates comb
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_deck_term_prefix_carrier;<br>
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_routing_rules;<p>
 **Implementation Scenario 1 - Cache Load**<br>
-In the interest of scalability and dipping speed we would recommend loading a sorted key set into cache server cluster like REDIS.<br>
+In the interest of scalability and dipping speed we would recommend loading a sorted key set into cache server cluster like REDIS.<p>
+Execute the following query to return routing rules for a specific customer trunk group.<br>
+`select sorted_set_key, value, key_order from mv_redis_routing_rules where tg_id_customer = '123' order by sorted_set_key, key_order`
+
 
