@@ -7,6 +7,7 @@ Note: These recommendations are specific to maintenance of the software. They do
 REFRESH MATERIALIZED VIEW mv_redis_deck_term_prefix_customer; --Use this command to refresh customer rates daily (overnight). The view will be empty during the refresh.<br>
 OR <br>
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_deck_term_prefix_customer; --Use this command to refresh customer rates daily (overnight). The view will not be empty during the refresh but it will take longer to run than the option above.<p>
+**mv_tg_rates_customer**<br>
 REFRESH MATERIALIZED VIEW mv_tg_rates_customer; --Use this command to refresh customer rates daily (overnight). The view will be empty during the refresh.<br>
 OR<br>
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_tg_rates_customer; --Use this command to refresh customer rates daily (overnight). The view will not be empty during the refresh but it will take longer to run than the option above.<p>
