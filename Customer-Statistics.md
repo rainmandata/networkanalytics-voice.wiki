@@ -116,3 +116,16 @@ This page describes the various customer statistics and what levels they are bro
 * 487%
 * LCR Depth
 <p>
+
+**Per Destination LATA**<br>
+* Attempts
+* Completions
+* ASR (Answer Seizure Ratio)
+* Raw Duration
+* Billed Duration
+* ACD/ALOC (Average Call Duration)
+* SDR (Short Duration Ratio)
+* Revenue
+* Cost
+* Profit
+<p>
