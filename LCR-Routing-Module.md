@@ -23,7 +23,7 @@ This will return an ordered record set based on the customer trunk group and pre
 
 ### Module Maintenance
 Run these two commands to rebuild LCR dataset when new carrier decks become effective. We recommend running them each night in case you miss a new carrier deck.<br>
-REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_deck_term_prefix_carrier;
+REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_deck_term_prefix_carrier;<br>
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_lcr;
 <p>
 Run this command on-demand if you change routing profile of a customer trunk group.<br>
