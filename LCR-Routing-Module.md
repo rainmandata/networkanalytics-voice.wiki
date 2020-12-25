@@ -27,3 +27,4 @@ REFRESH MATERIALIZED VIEW CONCURRENTLY mv_redis_deck_term_prefix_carrier;
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_lcr;
 <p>
 Run this command on-demand if you change routing profile of a customer trunk group.<br>
+REFRESH MATERIALIZED VIEW CONCURRENTLY mv_lcr;<p>
