@@ -1,6 +1,6 @@
 The following database maintenance operations should be performed. Some of these jobs have dependencies on each other so we recommend executing them in the order specified here.<p>
 
-Note: These recommendations are specific to maintenance of the software. They do not include standard database maintenance like backups, vacuum, etc.<p>
+Note: These recommendations are specific to maintenance of the Rain Man platform. They do not include standard database maintenance like backups, vacuum, etc.<p>
 
 ### Daily
 **mv_redis_deck_term_prefix_customer**<br>
