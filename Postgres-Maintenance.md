@@ -1,3 +1,3 @@
 Incomplete
 
-Discuss backups, vacuuming, etc.
+Discuss backups, vacuuming, default setting, etc.
