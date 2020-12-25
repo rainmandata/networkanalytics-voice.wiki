@@ -21,3 +21,8 @@ NOTE: We do not recommend this method but it is technically available so we will
 This will return an ordered record set based on the customer trunk group and prefix. As in the Cache Load scenario, we will return all the routing options in the trunk group's routing profile. You will need to filter routing options that are not application to this specific call attempt.<p>
 
 
+### Module Maintenance
+Run these two commands overnight to rebuild lcr dataset as new carrier decks become effective.<br>
+
+<p>
+Run this command on-demand if you change routing profile of a customer trunk group.<br>
