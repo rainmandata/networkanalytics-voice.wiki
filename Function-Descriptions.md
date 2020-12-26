@@ -1,1 +1,1 @@
-TBD
+**fnprocess_cdr_customer()** - This function is used to process customer CDR batches that have been inserted into the cdr_customer table. You can specifcy the batch_id to process. If you execute it with no batch_id specified, it will choose the oldest customer CDR batch and process it.<p>
