@@ -7,3 +7,12 @@ Use the steps below to build a customer within the platform.
 1. Load the customer deck into the deck_term_prefix_customer table. We recommend including the country code in the prefix.
 1. Link the customer deck to the customer trunk group by adding a row in the decks_apply_customer table. 
 1. Create 1 entry in the tg_routing table for each carrier trunk group that is in route for this customer trunk group.
+<p>
+Data Relationships<br>
+--customer (header record)
+----trunk groups (one or more trunk groups assigned to a customer)
+------trunks (one or more customer trunks assigned to customer trunk group)
+----decks (deck assigned to customer trunk group)
+------deck_term_prefix (deck rows assigned to a deck)
+----deck_apply (deck assigned to customer trunk group by date)
+----routing (1 or more carrier trunk groups assigned to customer trunk group routing profile)
