@@ -1,5 +1,6 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
+2021-01-04 - Initial release of data retention policies. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/21)<br>
 2021-01-04 - Initial release of Customer Network aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/20)<br>
 2021-01-04 - Addition of the daily breakdown to the Customer Network aggregate. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/19)<br>
 2021-01-04 - Addition of the hourly breakdown to the Customer Network aggregate. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/18)<br>
