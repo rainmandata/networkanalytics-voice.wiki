@@ -1,3 +1,6 @@
+### System Config Table
+**data_retention_setup** - This table stores the data retention setup for each data set.<br>
+
 ### Carrier Tables
 **carriers** - This table holds base carrier information. 1 row per carrier. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_carriers.txt)<br>
 **trunk_groups_carrier** - This table holds the base information for each trunk group on a carrier. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_trunk_groups_carrier.txt)<br>
