@@ -16,5 +16,5 @@
 ### CDR Tables
 **cdr_customer** - This table is used to bulk ingest customer CDR into the platform. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_cdr_customer.txt)<br>
 ### Aggregate Tables<br>
-Aggregate tables are used to store detailed records as summary aggregates.<br>
+Aggregate tables are used to store detailed records as summary aggregates.<p>
 **agg_customer_batch** - This table store aggregated values for each customer CDR batch processed. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_batch.txt)<br>
