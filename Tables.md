@@ -1,4 +1,4 @@
-### System Config Table
+### System Config Tables
 **data_retention_setup** - This table stores the data retention setup for each data set.<br>
 
 ### Carrier Tables
