@@ -1,5 +1,5 @@
 This page describes the various customer statistics and what levels they are broken down at.<p>
-**Network-wide**<br>
+**Network-wide** - Available in per-minute, hourly and daily breakdowns<br>
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
