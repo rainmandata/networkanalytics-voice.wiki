@@ -6,3 +6,11 @@ Use the steps below to build a carrier within the platform.
 1. Create 1 row in the decks_carrier table for the deck that will be assigned to the carrier trunk group.
 1. Load the carrier deck into the deck_term_prefix_carrier table. We recommend including the country code in the prefix.
 1. Link the carrier deck to the carrier trunk group by adding a row in the decks_apply_carrier table. 
+
+Data Relationships<br>
+--carrier
+----trunk groups
+------trunks
+----decks
+------deck_term_prefix
+----deck_apply
