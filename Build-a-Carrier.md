@@ -8,9 +8,9 @@ Use the steps below to build a carrier within the platform.
 1. Link the carrier deck to the carrier trunk group by adding a row in the decks_apply_carrier table. 
 
 Data Relationships<br>
---carrier
-----trunk groups
-------trunks
-----decks
-------deck_term_prefix
-----deck_apply
+--carrier<br>
+----trunk groups<br>
+------trunks<br>
+----decks<br>
+------deck_term_prefix<br>
+----deck_apply<br>
