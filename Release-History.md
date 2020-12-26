@@ -1,7 +1,7 @@
 Below is a list of new feature deployments in reverse-chronological order.
 
 
-
+2021-01-04 - Initial release of the Customer CDR module which generates statistics for customer CDR. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/17)<p>
 2021-01-03 - LCR Instructions<br> This module will use the carrier rates and customer trunk group routing profile to generate LCR ("Least Cost Router") instructions for all customer trunk groups. The results can be loaded into a sorted key cache for real-time dipping. <br>[Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/14)<p>
 2021-01-02 - Customer Rate Dipping. <br>This module will produce record sets suitable for key/value caching of customer rates or direct database access by customer trunk group / prefix / jurisdiction. <br>[Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/13)<p>
 2021-01-01 - Base platform deployment.<p>
