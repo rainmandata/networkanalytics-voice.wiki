@@ -20,3 +20,4 @@
 ### Aggregate Tables<br>
 Aggregate tables are used to store detailed records as summary aggregates.<p>
 **agg_customer_batch** - This table stores aggregated values for each customer CDR batch processed. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_batch.txt)<br>
+**agg_customer_network_1min** - This table stores aggregated values of customer-side CDR, network-wide, broken down per minute. It is ideally suited for graphing. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_batch.txt)<br>
