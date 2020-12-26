@@ -1,5 +1,7 @@
 This page describes the various customer statistics and what levels they are broken down at.<p>
 **Network-wide** - Available in per-minute, hourly and daily breakdowns<br>
+Base Tables: agg_customer_network_1min / agg_customer_network_hourly / agg_customer_network_daily<br>
+Formatted Views: vw_agg_customer_network_1min / vw_agg_customer_network_hourly / vw_agg_customer_network_daily<br>
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
