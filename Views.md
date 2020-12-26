@@ -4,3 +4,5 @@ Below is a description of each view in the platform.<p>
 ### Aggregate Views
 **vw_agg_customer_network_1min** - This view will return formatted rows of the customer-side, network-wide aggregate, broken down per minute. It is ideally suited for detailed graphing and alarms. [View Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/vw_agg_customer_network_1min.txt)<br>
 **vw_agg_customer_network_hourly** - This view will return formatted rows of the customer-side, network-wide aggregate, broken down per hour. It is ideally suited for hourly graphing and trending. [View Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/vw_agg_customer_network_hourly.txt)<br>
+**vw_agg_customer_network_daily** - This view will return formatted rows of the customer-side, network-wide aggregate, broken down per day. It is ideally suited for day by day reporting. [View Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/vw_agg_customer_network_daily.txt)<br>
+
