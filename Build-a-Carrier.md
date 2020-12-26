@@ -9,8 +9,8 @@ Use the steps below to build a carrier within the platform.
 
 Data Relationships<br>
 --carrier<br>
-----trunk groups<br>
-------trunks<br>
-----decks<br>
-------deck_term_prefix<br>
-----deck_apply<br>
+----trunk groups (one or more trunk groups assigned to a carrier)<br>
+------trunks (one or more carrier trunks assigned to carrier trunk group)<br>
+----decks (deck assigned to carrier trunk group)<br>
+------deck_term_prefix (deck rows assigned to a deck)<br>
+----deck_apply (deck assigned to carrier trunk group by date)<br>
