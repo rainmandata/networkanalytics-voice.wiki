@@ -1,5 +1,6 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
+2021-01-04 - Hourly breakdown added to customer SIP code aggregate. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/23)<br>
 2021-01-04 - Initial release of customer SIP code aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/22)<br>
 2021-01-04 - Initial release of data retention policies. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/21)<br>
 2021-01-04 - Initial release of Customer Network aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/20)<br>
