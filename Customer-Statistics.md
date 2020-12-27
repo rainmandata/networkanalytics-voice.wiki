@@ -18,7 +18,7 @@ Formatted Views: vw_agg_customer_network_1min / _hourly / _daily<br>
 * 404%
 * 486%
 * 487%
-* All other SIP codes
+* All other SIP codes (agg_customer_network_sipcode_1min / _hourly / _daily)
 * LCR Depth
 <p>
 
