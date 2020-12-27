@@ -11,7 +11,7 @@ Formatted Views: vw_agg_customer_network_1min / _hourly / _daily<br>
 * Raw Duration
 * Billed Duration
 * ACD/ALOC (Average Call Duration)
-* SDR (Short Duration Ratio)
+* SDR (Short Duration Ratio/Percentage)
 * Revenue
 * Cost
 * Profit
