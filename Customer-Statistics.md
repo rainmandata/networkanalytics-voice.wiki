@@ -165,7 +165,7 @@ Formatted Views: vw_agg_customer_network_1min / vw_agg_customer_network_hourly /
 * Profit
 <p>
 
-**Per Destination CLLI (Silly) **<br>
+**Per Destination CLLI (Silly)**<br>
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
