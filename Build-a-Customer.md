@@ -11,8 +11,8 @@ Use the steps below to build a customer within the platform.
 Data Relationships<br>
 --customer (header record)<br>
 &nbsp;&nbsp;|-->trunk groups (one or more trunk groups assigned to a customer)<br>
-------trunks (one or more customer trunks assigned to customer trunk group)<br>
-----decks (deck assigned to customer trunk group)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;|-->trunks (one or more customer trunks assigned to customer trunk group)<br>
+----decks (deck assigned to customer trunk group via deck_apply_customer)<br>
 ------deck_term_prefix (deck rows assigned to a deck)<br>
 ----deck_apply (deck assigned to customer trunk group by date)<br>
 ----routing (1 or more carrier trunk groups assigned to customer trunk group routing profile)<br>
