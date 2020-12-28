@@ -24,7 +24,8 @@
 Aggregate tables are used to store detailed records as summary aggregates. See [Data Retention](https://github.com/rainmandata/networkanalytics-voice/wiki/Data-Retention) for more details on the flow of data in Rain Man.<p>
 1-minute aggregates are ideally suited for NOC graphing and alarms.<br>
 Hourly aggregates are ideally suited for hourly graphing and trending throughout the day.<br>
-Daily aggregates are ideally suited for day by day graphing and long-term reporting.<p>
+Daily aggregates are ideally suited for day by day graphing and long-term reporting.<br>
+BatchIDs are left intact for minute, hourly and daily aggregates in the event CDR reprocessing is required.<p>
 **agg_customer_batch** - This table stores aggregated values for each customer CDR batch processed. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_batch.txt)<br>
 **agg_customer_network_1min** - This table stores aggregated values of customer-side CDR, network-wide, broken down per minute. It is ideally suited for detailed graphing and alarms. The batch_id is left intact in this table in case CDR reprocessing is required. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_network_1min.txt)<br>
 **agg_customer_network_hourly** - This table stores aggregated values of customer-side CDR, network-wide, broken down by hour. It is ideally suited for hourly graphing and trending. The batch_id is left intact in this table in case CDR reprocessing is required. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_network_hourly.txt)<br>
