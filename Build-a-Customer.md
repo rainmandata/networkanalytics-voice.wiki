@@ -9,10 +9,10 @@ Use the steps below to build a customer within the platform.
 1. Create 1 entry in the tg_routing table for each carrier trunk group that is in route for this customer trunk group.
 <p>
 Data Relationships<br>
---customer (header record)<br>
-&nbsp;&nbsp;&nbsp;-->trunk groups (one or more trunk groups assigned to a customer)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->trunks (one or more customer trunks assigned to customer trunk group)<br>
-&nbsp;&nbsp;-->decks (deck assigned to customer trunk group via deck_apply_customer)<br>
-------deck_term_prefix (deck rows assigned to a deck)<br>
-----deck_apply (deck assigned to customer trunk group by date)<br>
-----routing (1 or more carrier trunk groups assigned to customer trunk group routing profile)<br>
+customer (header record)<br>
+trunk groups (one or more trunk groups assigned to a customer)<br>
+trunks (one or more customer trunks assigned to customer trunk group)<br>
+decks (deck assigned to customer trunk group via deck_apply_customer)<br>
+deck_term_prefix (deck rows assigned to a deck)<br>
+deck_apply (deck assigned to customer trunk group by date)<br>
+tg_routing (1 or more carrier trunk groups assigned to customer trunk group routing profile)<br>
