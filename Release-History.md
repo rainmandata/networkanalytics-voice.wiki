@@ -1,14 +1,15 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
-2021-01-04 - SIP code aggregate added to data retention policies. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/25)<br>
-2021-01-04 - Daily breakdown added to customer SIP code aggregate. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/24)<br>
-2021-01-04 - Hourly breakdown added to customer SIP code aggregate. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/23)<br>
-2021-01-04 - Initial release of customer SIP code aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/22)<br>
-2021-01-04 - Initial release of data retention policies. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/21)<br>
-2021-01-04 - Initial release of Customer Network aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/20)<br>
-2021-01-04 - Addition of the daily breakdown to the Customer Network aggregate. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/19)<br>
-2021-01-04 - Addition of the hourly breakdown to the Customer Network aggregate. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/18)<br>
-2021-01-04 - Initial release of the Customer CDR module which generates statistics for customer CDR.<br> [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/17)<p>
-2021-01-03 - [LCR Routing Module](https://github.com/rainmandata/networkanalytics-voice/wiki/LCR-Routing-Module)<br> This module will use the carrier rates and customer trunk group routing profile to generate LCR ("Least Cost Router") instructions for all customer trunk groups. The results can be loaded into a sorted key cache for real-time dipping. <br>[Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/14)<p>
+### January, 2021
+2021-01-02 - SIP code aggregate added to data retention policies. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/25)<br>
+2021-01-02 - Daily breakdown added to customer SIP code aggregate. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/24)<br>
+2021-01-02 - Hourly breakdown added to customer SIP code aggregate. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/23)<br>
+2021-01-02 - Initial release of customer SIP code aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/22)<br>
+2021-01-02 - Initial release of data retention policies. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/21)<br>
+2021-01-02 - Initial release of Customer Network aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/20)<br>
+2021-01-02 - Addition of the daily breakdown to the Customer Network aggregate. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/19)<br>
+2021-01-02 - Addition of the hourly breakdown to the Customer Network aggregate. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/18)<br>
+2021-01-02 - Initial release of the Customer CDR module which generates statistics for customer CDR.<br> [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/17)<p>
+2021-01-02 - [LCR Routing Module](https://github.com/rainmandata/networkanalytics-voice/wiki/LCR-Routing-Module)<br> This module will use the carrier rates and customer trunk group routing profile to generate LCR ("Least Cost Router") instructions for all customer trunk groups. The results can be loaded into a sorted key cache for real-time dipping. <br>[Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/14)<p>
 2021-01-02 - Customer Rate Dipping module <br>This module will produce data sets suitable for key/value caching of customer rates or direct database access by customer trunk group / prefix / jurisdiction. <br>[Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/13)<p>
 2021-01-01 - Base platform deployment.<p>
