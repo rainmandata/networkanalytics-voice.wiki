@@ -22,7 +22,7 @@ Related Views: vw_agg_customer_network_1min / _hourly / _daily<br>
 * LCR Depth
 <p>
 
-**Per Customer Trunk Group** - Available in per-minute, hourly and daily breakdowns<p>
+**Per Customer Trunk Group** - These statistics are primarily used for to report on customer trunk group performance. They are available in per-minute, hourly and daily breakdowns<p>
 Base Tables: agg_customer_tg_1min / _hourly / _daily<br>
 Related Views: vw_agg_customer_tg_1min / _hourly / _daily<br>
 * Attempts
