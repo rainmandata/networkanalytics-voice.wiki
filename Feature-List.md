@@ -5,7 +5,4 @@
 **Customer Routing Profiles**<br>
 **Customer Rates** - Store customer rates by prefix/jurisdiction and produce data sets suitable for storage in cache servers. (REDIS, etc)<br>
 **LCR Instructions** - Store vendor rates and produce [LCR routing instructions](https://github.com/rainmandata/networkanalytics-voice/wiki/LCR-Routing-Module) by customer trunk group. Instructions suitable for storage in cache servers. (REDIS, etc)<br>
-
-
-
-* Store carrier and provisioning information. [Build a Carrier](https://github.com/rainmandata/networkanalytics-voice/wiki/Build-a-Carrier)
+**Carrier Provisioning** - Store customer and provisioning information in a centralized location. [Build a Carrier]
