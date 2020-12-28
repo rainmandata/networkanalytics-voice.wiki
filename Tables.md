@@ -33,4 +33,6 @@ BatchIDs are left intact for minute, hourly and daily aggregates in the event CD
 **agg_customer_network_sipcode_1min** - This table stores aggregated counts of customer-side, network-wide SIP codes, broken down per minute. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_network_sipcode_1min.txt)<br>
 **agg_customer_network_sipcode_hourly** - This table stores aggregated counts of customer-side, network-wide SIP codes, broken down by hour. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_network_sipcode_hourly.txt)<br>
 **agg_customer_network_sipcode_daily** - This table stores aggregated counts of customer-side, network-wide SIP codes, broken down by day. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_network_sipcode_daily.txt)<br>
-**agg_customer_tg_1min** - This table stores aggregated values for customer trunk groups broken down by minute.
+**agg_customer_tg_1min** - This table stores aggregated values for customer trunk groups broken down by minute.<br>
+**agg_customer_tg_hourly** - This table stores aggregated values for customer trunk groups broken down by hour.<br>
+**agg_customer_tg_daily** - This table stores aggregated values for customer trunk groups broken down by day.<br>
