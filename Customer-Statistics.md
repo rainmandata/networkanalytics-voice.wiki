@@ -48,6 +48,7 @@ Related Views: vw_agg_customer_tg_1min / _hourly / _daily<br>
 <p>
 
 **Per Customer Trunk Group / Routing Prefix**<br>
+This aggregate helps us diagnose the performance of each routing prefix so we can customize the customer's deck for optimal completion.<br>
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
