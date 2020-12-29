@@ -22,9 +22,9 @@
 **cdr_customer** - This table is used to bulk ingest customer CDR into the platform. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_cdr_customer.txt)<br>
 ### Aggregate Tables<br>
 Aggregate tables are used to store detailed records as summary aggregates. See [Data Retention](https://github.com/rainmandata/networkanalytics-voice/wiki/Data-Retention) for more details on the flow of data in Rain Man.<p>
-1-minute aggregates are ideally suited for NOC graphing and alarms.<br>
-Hourly aggregates are ideally suited for hourly graphing and trending throughout the day.<br>
-Daily aggregates are ideally suited for day by day graphing and long-term reporting.<br>
+* 1-minute aggregates are ideally suited for NOC graphing and alarms.<br>
+* Hourly aggregates are ideally suited for hourly graphing and trending throughout the day.<br>
+* Daily aggregates are ideally suited for day by day graphing and long-term reporting.<p>
 BatchIDs are left intact for minute, hourly and daily aggregates in the event CDR reprocessing is required.<br>
 All aggregate data sets have related [views](https://github.com/rainmandata/networkanalytics-voice/wiki/Views) that produce additional fields derived by aggregate counts. We recommend using the views instead of directly accessing aggregate tables.<p>
 **agg_customer_batch** - This table stores aggregated values for each customer CDR batch processed. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_batch.txt)<br>
@@ -37,3 +37,6 @@ All aggregate data sets have related [views](https://github.com/rainmandata/netw
 **agg_customer_tg_1min** - This table stores aggregated values for customer trunk groups broken down by minute. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_tg_1min.txt)<br>
 **agg_customer_tg_hourly** - This table stores aggregated values for customer trunk groups broken down by hour. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_tg_hourly.txt)<br>
 **agg_customer_tg_daily** - This table stores aggregated values for customer trunk groups broken down by day. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_tg_daily.txt)<br>
+**agg_customer_tg_routingprefix_1min** - This table stores aggregated values for customer trunk groups / routing prefix broken down by minute. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_tg_routingprefix_1min.txt)<br>
+**agg_customer_tg_routingprefix_hourly** - This table stores aggregated values for customer trunk groups / routing prefix broken down by hour. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_tg_routingprefix_hourly.txt)<br>
+**agg_customer_tg_routingprefix_daily** - This table stores aggregated values for customer trunk groups / routing prefix broken down by day. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_tg_daily.txt)<br>
