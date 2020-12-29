@@ -58,6 +58,8 @@ Related Views: vw_agg_customer_tg_routingprefix_1min / _hourly / _daily<br>
 <p>
 
 **Per Customer Signal IP**<br>
+These statistics are primarily used to detect misconfigurations on customer's signaling equipment. They are available in per-minute, hourly and daily breakdowns<p>
+Base Tables: agg_customer_signalip_1min / _hourly / _daily<br>
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
