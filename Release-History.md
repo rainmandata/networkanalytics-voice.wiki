@@ -1,7 +1,8 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
 ### January, 2021
-2021-01-02 - Initial release of the customer trunk group / prefix aggregate. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/30)<br>
+2021-01-02 - Initial release of the customer trunk group / prefix aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/31)<br>
+2021-01-02 - Initial release of the customer trunk group / prefix aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/30)<br>
 2021-01-02 - Initial release of customer trunk group aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/29)<br>
 2021-01-02 - Initial release of customer trunk group aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/27)<br>
 2021-01-02 - vw_agg_customer_network_1min view will now retune average CPS for the minute. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/26)<br>
