@@ -25,7 +25,7 @@ Aggregate tables are used to store detailed records as summary aggregates. See [
 * 1-minute aggregates are ideally suited for NOC graphing and alarms.<br>
 * Hourly aggregates are ideally suited for hourly graphing and trending throughout the day.<br>
 * Daily aggregates are ideally suited for day by day graphing and long-term reporting.<p>
-BatchIDs are left intact for minute, hourly and daily aggregates in the event CDR reprocessing is required.<br>
+BatchIDs are left intact for minute, hourly and daily aggregates in the event CDR reprocessing is required. Reprocessing the same CDR batch will clean out the tainted data.<br>
 All aggregate data sets have related [views](https://github.com/rainmandata/networkanalytics-voice/wiki/Views) that produce additional fields derived by aggregate counts. We recommend using the views instead of directly accessing aggregate tables.<p>
 **agg_customer_batch** - This table stores aggregated values for each customer CDR batch processed. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_batch.txt)<br>
 **agg_customer_network_1min** - This table stores aggregated values of customer-side CDR, network-wide, broken down per minute. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_network_1min.txt)<br>
