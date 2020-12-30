@@ -81,7 +81,8 @@ Related Views: vw_agg_customer_signalip_1min / _hourly / _daily<br>
 * LCR Depth
 <p>
 
-**Per Customer Media IP**<br>
+**Per Customer Media IP** - These statistics are primarily used to identify varying behaviors in a customer's media IP range provided they are not anchoring media. It can be particularly useful when a customer a mixing different traffic types onto your route. They are available in per-minute, hourly and daily breakdowns<p>
+Base Tables: agg_customer_mediaip_1min / _hourly / _daily<br>
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
