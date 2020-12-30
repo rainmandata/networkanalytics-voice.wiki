@@ -4,6 +4,7 @@ transactions table - used to store financial transactions from external systems.
 **Table - transactions**<br>
 Fields<br>
 customer_id - Foreign key to customers table.<br>
+tg_id - Optional. Used to associated a transaction to a specific customer trunk group.<br>
 tran_date - Date of the recorded transaction.<br>
 tran_amount - Amount of the transaction. Payments = positive value. Fees = negative value.<br>
 tran_ref - Text value used to reference system the transaction originating from. e.g your payment processor or billing system.<br>
