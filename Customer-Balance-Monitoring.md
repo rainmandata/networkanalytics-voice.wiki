@@ -15,3 +15,9 @@ tran_summ - Summarized value of the records in the transactions table.<br>
 usage - Summarized value of the customer's usage records in Rain Man.<br>
 running_balance - tran_summ minus usage. A positive value indicates a credit balance. A negative value indicates a debit (owing) balance.<p>
 
+**Prerequisites**<br>
+1. Rows in trunk_groups_customer must have customer_id assigned so we can associate the CDR usage to a customer.<br>
+1. Table - transactions_customer<br>
+1. View - vw_transaction_summary_customer<br>
+1. View - vw_usage_summary_customer<br>
+1. View - vw_balances_customer<br>
