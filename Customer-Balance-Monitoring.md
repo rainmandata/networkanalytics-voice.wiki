@@ -1,0 +1,2 @@
+Rain Man is not a billing system but since it does ingest your network's CDR in near-real time it has the ability to calculate a customer's running balance provided it is aware of financial transactions (payments, credits, adjustments, etc) that influence balance.<p>
+The formula is uses is pretty straight-forward. running_balance = sum(transactions) - usage_in_rainman<p>
