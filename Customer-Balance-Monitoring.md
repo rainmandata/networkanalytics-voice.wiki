@@ -10,7 +10,7 @@ tran_amount - Amount of the transaction. Payments = positive value. Fees = negat
 tran_ref - Text value used to reference system the transaction originating from. e.g your payment processor or billing system.<br>
 tran_desc - Text description of the transaction.<br>
 id - System-generated record ID.<p>
-**View - vw_customer_balances**<br>
+**View - vw_balances_customer**<br>
 This view will return 3 fields for each customer.<br>
 tran_summ - Summarized value of the records in the transactions table.<br>
 usage - Summarized value of the customer's usage records in Rain Man.<br>
