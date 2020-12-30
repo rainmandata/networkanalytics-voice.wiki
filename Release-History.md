@@ -1,6 +1,7 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
 ### January, 2021
+2021-01-02 - Initial release of the customer media IP aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/35) <br>
 2021-01-02 - Initial release of customer media IP aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/34)<br>
 2021-01-02 - Initial release of customer signaling IP aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/33)<br>
 2021-01-02 - Initial release of customer signaling IP aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/32)<br>
