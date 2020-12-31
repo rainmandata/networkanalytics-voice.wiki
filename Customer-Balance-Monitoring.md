@@ -1,6 +1,6 @@
 Rain Man is not a billing system but since it does ingest your network's CDR in near-real time it has the ability to calculate a customer's running balance provided it is aware of financial transactions (payments, credits, adjustments, etc) that influence a customer's balance.<p>
 The formula it uses is pretty straight-forward. sum(transactions) - sum(usage_in_rainman) = running_balance<p>
-**Table - transactions**<br>
+**Table - transactions_customer**<br>
 Used to store financial transactions from external systems. Positive amounts are for credit transactions like payments whereas negative amounts are for debit transactions like fees.<p>
 Fields<br>
 customer_id - Foreign key to customers table.<br>
