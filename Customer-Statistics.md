@@ -106,6 +106,7 @@ Related Views: vw_agg_customer_mediaip_1min / _hourly / _daily<br>
 
 **Per SwitchID (your ingress signal device)**<br>
 Base Tables: agg_customer_switchid_1min / _hourly / _daily<br>
+Related Views: vw_agg_customer_switchid_1min / _hourly / _daily<br>
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
