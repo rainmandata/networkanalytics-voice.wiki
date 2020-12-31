@@ -3,7 +3,7 @@ This page is a list of features we think are cool and intend to develop. Feature
 **Super-slick Dashboard** - As it turns out, programmers that can develop truly nice graphical dashboards are rare and super-expensive to hire. Rain Man is currently an unfunded project so the initial release will just be using a hosted graphical/charting service. Stay-tuned for updates on this.<p>
 **Traffic Profile Monitoring** - Configure target behavior for customer traffic and carrier performance for various statistics.<p>
 **Traffic Loss Alarm** - Receive alarms if a customer's traffic drops off.<p>
-**Customer Balance Monitoring** - Rain Man is certainly not a billing system by any stretch but it can rate customer CDR about as quickly as you can feed it in making it capable of monitoring customer balances.<p>
+
 **Capacity Graphing** - Addition of CPS and Port graphing network-wide, by switch, by customer, by customer trunk group, by customer trunk, by vendor, by vendor trunk group and by vendor trunk.<p>
 **Fraud Detection** - We haven't worked out the nitty-gritty on this but we intend to develop a module to detect unusual behavior on a customer's account.<p>
 **LO/TFO Jurisdictions** - Support for Local Origination and Toll-free Origination jurisdictions.<p>
