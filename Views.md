@@ -3,6 +3,7 @@ Below is a description of each view in the platform.<p>
 ### Customer Views
 **vw_current_tg_deck_customer** - This view will return the current deck assigned to each customer trunk group. [View Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/vw_current_tg_deck_customer.txt)<br>
 **vw_transaction_summary_customer** - This view return a summary of financial transactions per customer. It is used in the [Customer Balance Monitoring module](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Balance-Monitoring-Module).<br>
+**vw_usage_summary_customer** - This view return a summary of usage per customer. It is used in the [Customer Balance Monitoring module](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Balance-Monitoring-Module).<br>
 ### Aggregate Views
 * 1-minute aggregates are ideally suited for NOC graphing and alarms.<br>
 * Hourly aggregates are ideally suited for hourly graphing and trending throughout the day.<br>
