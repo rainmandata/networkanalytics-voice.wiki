@@ -1,6 +1,7 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
 ### January, 2021
+2021-01-02 - Initial release of the SwitchID aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/38)<br>
 2021-01-02 - Initial release of the SwitchID aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/37)<br>
 2021-01-02 - Initial release of the Customer Balance Monitoring module. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/36)<br>
 2021-01-02 - Initial release of the customer media IP aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/35) <br>
