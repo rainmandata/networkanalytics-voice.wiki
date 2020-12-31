@@ -17,7 +17,9 @@
 **decks_customer** - This table holds the deck header information for customers. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_decks_customer.txt)<br>
 **deck_term_prefix_customer** - This table holds the customer deck entries. It is only required if using Rain Man for rating or dipping customer rates during routing. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_deck_term_prefix_customer.txt)<br>
 **decks_apply_customer** - This table is used to control what date various decks get applied to customer trunk groups. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_decks_apply_customer.txt)<br>
-**tg_routing** - This table stores 1 row for each carrier trunk group in route for a customer trunk group. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_tg_routing.txt)
+**tg_routing** - This table stores 1 row for each carrier trunk group in route for a customer trunk group. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_tg_routing.txt)<br>
+**transaction_customer** - This table stores external financial transactions. It is used in the Customer Balance Monitoring module.<br>
+
 ### CDR Tables
 **cdr_customer** - This table is used to bulk ingest customer CDR into the platform. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_cdr_customer.txt)<br>
 ### Aggregate Tables<br>
