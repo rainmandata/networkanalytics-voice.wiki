@@ -21,7 +21,7 @@ agg_customer_network_sipcode_1min<br>
 agg_customer_network_sipcode_hourly<br>
 agg_customer_network_sipcode_daily<br>
 <p>
-Views<br>
+Views - These provide additional derivative fields from the base tables.<br>
 vw_agg_customer_network_1min<br>
 vw_agg_customer_network_hourly<br>
 vw_agg_customer_network_daily<br>
