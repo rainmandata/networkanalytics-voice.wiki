@@ -125,6 +125,7 @@ Related Views: vw_agg_customer_switchid_1min / _hourly / _daily<br>
 
 **Per ANI**<br>
 Base Tables: agg_customer_ani_1min / _hourly / _daily<br>
+Related Views: vw_agg_customer_ani_1min / _hourly / _daily<br>
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
