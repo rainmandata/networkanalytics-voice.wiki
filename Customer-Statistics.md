@@ -1,5 +1,5 @@
 This page describes the various customer statistics and what levels they are broken down at.<p>
-**Network-wide** - These statistics are primarily used for network-wide dashboards and reporting. They are available in per-minute, hourly and daily breakdowns. [Explanation](https://github.com/rainmandata/networkanalytics-voice/wiki/Network-Statistics)<p>
+**Network-wide** - These statistics are primarily used for network-wide dashboards and reporting. They are available in per-minute, hourly and daily breakdowns. [Additional Explanation](https://github.com/rainmandata/networkanalytics-voice/wiki/Network-Statistics)<p>
 Base Tables: agg_customer_network_1min / _hourly / _daily<br>
 Related Views: vw_agg_customer_network_1min / _hourly / _daily<br>
 * Attempts
