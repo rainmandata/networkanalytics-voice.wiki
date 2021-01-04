@@ -140,7 +140,8 @@ Related Views: vw_agg_customer_ani_1min / _hourly / _daily<br>
 * LCR Depth
 <p>
 
-**Per Destination OCN**<br>
+**Per Destination LATA**<br>
+If your CDR do not contain the LATA field then it can be mapped in via the [LERG](https://github.com/rainmandata/networkanalytics-voice/wiki/LERG) dataset.
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
@@ -154,6 +155,7 @@ Related Views: vw_agg_customer_ani_1min / _hourly / _daily<br>
 <p>
 
 **Per Destination State/Province**<br>
+If your CDR do not contain the State/Province field then it can be mapped in via the [LERG](https://github.com/rainmandata/networkanalytics-voice/wiki/LERG) dataset.
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
@@ -167,6 +169,7 @@ Related Views: vw_agg_customer_ani_1min / _hourly / _daily<br>
 <p>
 
 **Per Destination OCN**<br>
+If your CDR do not contain the OCN field then it can be mapped in via the [LERG](https://github.com/rainmandata/networkanalytics-voice/wiki/LERG) dataset.
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
@@ -180,6 +183,7 @@ Related Views: vw_agg_customer_ani_1min / _hourly / _daily<br>
 <p>
 
 **Per Destination CLLI (Silly)**<br>
+If your CDR do not contain the CLLI field then it can be mapped in via the [LERG](https://github.com/rainmandata/networkanalytics-voice/wiki/LERG) dataset.
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
