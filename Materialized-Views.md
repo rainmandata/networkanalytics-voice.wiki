@@ -5,4 +5,5 @@ Materialized Views are a hybrid between a table and a view. They are basically a
 
 **mv_redis_deck_term_prefix_carrier** - This materialized view will convert deck row columns (inter/intra/etc) to vertical record set for dipping. e.g. 1 deck row with 3 rates will be 3 rows with a key. This is generally used when storing deck rates in key/value format.<p>
 **mv_redis_routing_rules** - This materialized view is used in the [LCR Routing Module](https://github.com/rainmandata/networkanalytics-voice/wiki/LCR-Routing-Module). See link for instructions.<p>
-**mv_lerg6** - Used to append LERG6 data to CDR.
+**mv_lerg6** - Used to append LERG6 data to CDR.<br>
+**mv_lerg6a** - Used to append LERG6 data to CDR.<br>
