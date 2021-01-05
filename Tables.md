@@ -1,5 +1,7 @@
 ### System Config Tables
 **data_retention_setup** - This table stores the data retention setup for each data set.<br>
+### LERG Tables
+**lerg6** - Used to append LERG data if not available in the CDR.
 
 ### Carrier Tables
 **carriers** - This table holds base carrier information. 1 row per carrier. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_carriers.txt)<br>
