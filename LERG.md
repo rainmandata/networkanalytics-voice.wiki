@@ -5,3 +5,7 @@ Prerequisites<br>
 1. Load your LERG dataset into lerg6 table
 1. Install the mv_lerg6 materialized view.
 1. Install the vw_lerg6a materialized view.
+<p>
+Run these commands any time you load/reload the lerg6 table.<br>
+REFRESH MATERIALIZED VIEW mv_lerg6;<br>
+REFRESH MATERIALIZED VIEW mv_lerg6a;<p>
