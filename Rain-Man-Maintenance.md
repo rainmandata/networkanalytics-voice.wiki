@@ -32,3 +32,7 @@ REFRESH MATERIALIZED VIEW CONCURRENTLY mv_lcr;<p>
 **Event - Customer Routing Change**<br>
 Run this command if a customer's routing profile changes mid-day.<br>
 REFRESH MATERIALIZED VIEW CONCURRENTLY mv_lcr;<p>
+**Event - Load/reload of the lerg6 table**<br>
+Run these commands any time you load/reload the lerg6 table.<br>
+REFRESH MATERIALIZED VIEW mv_lerg6;<br>
+REFRESH MATERIALIZED VIEW mv_lerg6a;<p>
