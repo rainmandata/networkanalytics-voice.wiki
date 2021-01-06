@@ -1,6 +1,7 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
 ### January, 2021
+2021-01-05 - Initial release of DNIS LATA aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/42)<br>
 2021-01-05 - Initial release of the LERG6 integration. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/41)<br>
 2021-01-03 - Initial release of the ANI aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/40)<br>
 2021-01-03 - Initial release of the ANI aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/39)<br>
