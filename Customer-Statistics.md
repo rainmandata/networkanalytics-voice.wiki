@@ -143,6 +143,7 @@ Related Views: vw_agg_customer_ani_1min / _hourly / _daily<br>
 **Per DNIS LATA**<br>
 If your CDR do not contain the LATA field then it can be mapped in via the [LERG](https://github.com/rainmandata/networkanalytics-voice/wiki/LERG) dataset.
 Base Tables: agg_customer_dnislata_1min / _hourly / _daily<br>
+Related Views: vw_agg_customer_dnislata_1min / _hourly / _daily<br>
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
