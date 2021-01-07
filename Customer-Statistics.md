@@ -172,6 +172,7 @@ If your CDR do not contain the State/Province field then it can be mapped in via
 
 **Per Destination OCN**<br>
 If your CDR do not contain the OCN field then it can be mapped in via the [LERG](https://github.com/rainmandata/networkanalytics-voice/wiki/LERG) dataset.
+Base Tables: agg_customer_dnisocn_1min / _hourly / _daily<br>
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
