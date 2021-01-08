@@ -1,6 +1,7 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
 ### January, 2021
+2021-01-07 - Initial release of DNIS OCN aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/45)<br>
 2021-01-06 - Addition of minimum PPM and minimum margin to trunk group setup. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/44)<br>
 2021-01-05 - Initial release of DNIS LATA aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/43)<br>
 2021-01-05 - Initial release of DNIS LATA aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/42)<br>
