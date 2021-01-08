@@ -14,3 +14,4 @@ This page is a list of features we think are cool and intend to develop. Feature
 **404/Disconnected Number Detection** - Detect disconnected numbers in CDR and use to create a bad number record set for pre-filtering. Specify the number of days a disconnected number should remain in the record set.<p>
 **Recommendations** - This module will look for common network issues we encounter and display the issue and recommendations.<p>
 **DID Management**<p>
+**CDR Archive**<p>
