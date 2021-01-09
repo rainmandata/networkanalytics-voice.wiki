@@ -17,6 +17,7 @@ If you're not in a network-full state then the approach is different. We don't w
 * You're attracting more attempts than the network can handle for specific prefixes. Resolution: Get more carrier capacity for the prefix or increase the price.<p>
 **Prerequisites**<br>
 * The deck should be on the customer for 7 days or more to have a good sample set of data.<br>
+* If you have made recent routing/config changes to the customer trunk group then let a couple days pass for fresh data.<br>
 * fnanalyze_deck_perf_customer() function needs to be installed.<br>
 <p>
 **Example Execution**<br>
