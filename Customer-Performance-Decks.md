@@ -8,3 +8,5 @@ Here is how it works.<br>
 * ASR
 * NER
 * Minutes
+<p>
+The output of this function will tell you what portions of the deck the customer is using and how each is performing. This provides you with information necessary to optimize the deck for performance. That said, what you do depends on little on your network state.<p>
