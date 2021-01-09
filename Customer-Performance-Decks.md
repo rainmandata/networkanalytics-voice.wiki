@@ -19,5 +19,7 @@ Prerequisites<br>
 * The deck should be on the customer for 7 days or more to have a good sample set of data.<br>
 * fnanalyze_deck_perf_customer() function needs to be installed.<br>
 <p>
+Example Execution<br>
+select * from fnanalyze_deck_perf_customer('123', '2021-01-01', '2020-01-07');<p>
 Future Augmentations<br>
 * Extend the feature to include statistics by prefix/jurisdiction to dive deeper.<br>
