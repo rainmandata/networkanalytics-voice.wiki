@@ -20,6 +20,6 @@ If you're not in a network-full state then the approach is different. We don't w
 * fnanalyze_deck_perf_customer() function needs to be installed.<br>
 <p>
 **Example Execution**<br>
-select * from fnanalyze_deck_perf_customer('123', '2021-01-01', '2020-01-07');<p>
+select * from fnanalyze_deck_perf_customer('123', '2021-01-01', '2021-01-07');<p>
 **Future Augmentations**<br>
 * Extend the feature to include statistics by prefix/jurisdiction to dive deeper.<br>
