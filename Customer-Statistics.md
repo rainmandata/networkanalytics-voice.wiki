@@ -159,6 +159,7 @@ Related Views: vw_agg_customer_dnislata_1min / _hourly / _daily<br>
 **Per Destination State/Province**<br>
 If your CDR do not contain the State/Province field then it can be mapped in via the [LERG](https://github.com/rainmandata/networkanalytics-voice/wiki/LERG) dataset.<br>
 Base Tables: agg_customer_dnisstate_1min / _hourly / _daily<br>
+Related Views: vw_agg_customer_dnisstate_1min / _hourly / _daily<br>
 * Attempts
 * Completions
 * ASR (Answer Seizure Ratio)
