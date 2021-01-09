@@ -18,3 +18,6 @@ If you're not in a network-full state then the approach is different. We don't w
 Prerequisites<br>
 * The deck should be on the customer for 7 days or more to have a good sample set of data.<br>
 * fnanalyze_deck_perf_customer() function needs to be installed.<br>
+<p>
+Future Augmentations<br>
+* Extend the feature to include statistics by prefix/jurisdiction to dive deeper.<br>
