@@ -1,5 +1,5 @@
 **fnprocess_cdr_customer()** - This function is used to process customer CDR batches that have been inserted into the [cdr_customer](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_cdr_customer.txt) table. You can specify the batch_id to process when you execute the function. If you execute it with no batch_id specified, it will choose the oldest customer CDR batch and process it. This function will output its actions during execution.<p>
-**fnanalyze_traffic_profile_customer()** - Analyze customer traffic profile and performance for a given period. Returns target value, actual value and variance for each statistic.<p>
+**fnanalyze_traffic_profile_customer()** - Analyze customer traffic profile and performance for a given period. Returns target value, actual value and variance for each statistic on each customer trunk group.<p>
 **fnprocess_data_retention()** - This function enforces the data retention policies defined in the data_retention_setup table. It should be scheduled to run during offpeak hours.<p>
 
 **fnanalyze_deck_perf_customer()** - This function analyzes the customer's deck performance over time and produces statistics to help optimize it.<p>
