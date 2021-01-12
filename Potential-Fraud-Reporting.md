@@ -11,3 +11,4 @@ In the output you can check the over/under and determine what to do. For example
 Prerequisites<br>
 1. Customer CDR feeding into cdr_customer with revenue/spend.<br>
 1. At least 7 days if traffic per customer trunk group. (Used to establish baseline)
+1. View: vw_daily_spend_customer_tg
