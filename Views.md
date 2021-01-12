@@ -8,6 +8,7 @@ Below is a description of each view in the platform.<p>
 **vw_daily_spend_customer_tg** - This view returns the daily spend history and day of week for all customer trunk groups. It is used for reporting, day of week trending and fraud detection.<br>
 **vw_spend_dayofweek_customer_tg** - This view will return the average spend for each customer trunk group for each day of the week. It is used for trending and by the fraud detection module when comparing normal customer spend on given days of the week.<br>
 **vw_agg_customer_tg_today** - This view will return customer trunk group statistics for today. Well-suited for dashboards.<br>
+**vw_potential_fraud_customer_tg_today** - This view is used to return the current day potential fraud data.<br>
 ### Aggregate Views
 * 1-minute aggregates are ideally suited for NOC graphing and alarms.<br>
 * Hourly aggregates are ideally suited for hourly graphing and trending throughout the day.<br>
