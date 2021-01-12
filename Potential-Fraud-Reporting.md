@@ -3,4 +3,5 @@ We've all been there. Someone out-smarted us, or one of our customers, and jacke
 There are limitless ways someone might gain access to your or your customer's networks. Regardless of their attack method, they pretty much all result in unusually high spend. This makes it pretty easy to detect and stop.<p>
 With this in mind, the detection method is pretty-straight-forward. Rain Man is aware of typical customer spend on any given day of the week. Each day of the week having different patterns (weekdays vs. weekends), it analyzes what is considered normal for a specific day of week and then compares it to current day of week to detect abnormalities from baseline. You can then use this information to determine if you need to intervene or not.<p>
 Prerequisites<br>
+1. Customer CDR feeding into cdr_customer with revenue/spend.
 1. At least 7 days if traffic per customer trunk group. (Used to establish baseline)
