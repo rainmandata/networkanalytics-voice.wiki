@@ -1,5 +1,5 @@
 **Customer Traffic Profiling** - Real-time customer traffic profiling for reporting, dashboards and alarms. [More Information](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Traffic-Profile-Monitoring)<p>
-**Customer Statistics and Reporting** - Generate [statistics](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Statistics) and reporting for your customers. <br>
+**Customer Statistics and Reporting** - Generate [statistics](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Statistics) and reporting for your customers. <p>
 **Fraud Detection Reporting** - This module will identify customer spend patterns that indicate potential fraud. [More Information](https://github.com/rainmandata/networkanalytics-voice/wiki/Potential-Fraud-Reporting)<p>
 **Customer Provisioning** - Store customer and provisioning information in a centralized location. [Build a Customer](https://github.com/rainmandata/networkanalytics-voice/wiki/Build-a-Customer)<br>
 **Customer Dashboards** - Consume real-time performance data for customer dashboards and alarms.<br>
