@@ -3,9 +3,9 @@
 * There are limitless ways someone might gain access to your or your customer's networks. Regardless of their attack method, they pretty much all result in unusually high spend. This makes it pretty easy to detect and stop.<p>
 * With this in mind, the detection method is pretty-straight-forward. Rain Man is aware of typical customer spend on any given day of the week. Each day of the week having different patterns (weekdays vs. weekends), it analyzes what is considered normal for a specific day of week and then compares it to current day of week to detect abnormalities from baseline. You can then use this information to determine if you need to intervene or not.<p>
 **Report Logic**
-* * Determine current day of week.
-* * Determine typical spend for each customer trunk group for current day of week.
-* * Determine over/under, in percentage, of typical spend vs. actual.
+* Determine current day of week.
+* Determine typical spend for each customer trunk group for current day of week.
+* Determine over/under, in percentage, of typical spend vs. actual.
 * <p>
 * In the output you can check the over/under and determine what to do. For example, being over by 10% is typically nothing to worry about but a customer that is 30% over could be. When fraudulent activity hits your network, it hits hard and fast. We recommend querying the report throughout the day and taking action when spend spikes.<p>
 * Prerequisites<br>
