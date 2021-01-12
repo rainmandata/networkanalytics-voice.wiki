@@ -6,6 +6,7 @@ Below is a description of each view in the platform.<p>
 **vw_usage_summary_customer** - This view return a summary of usage per customer. It is used in the [Customer Balance Monitoring module](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Balance-Monitoring-Module).<br>
 **vw_balances_customer** - This view return a running balance per customer. It is used in the [Customer Balance Monitoring module](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Balance-Monitoring-Module).<br>
 **vw_daily_spend_customer_tg** - This view returns the daily spend history and day of week for all customer trunk groups. It is used for reporting, day of week trending and fraud detection.<br>
+**vw_spend_dayofweek_customer_tg** - This view will return the average spend for each customer trunk group for each day of the week. It is used for trending and by the fraud detection module when comparing normal customer spend on given days of the week.<br>
 ### Aggregate Views
 * 1-minute aggregates are ideally suited for NOC graphing and alarms.<br>
 * Hourly aggregates are ideally suited for hourly graphing and trending throughout the day.<br>
