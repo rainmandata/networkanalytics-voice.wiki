@@ -15,3 +15,12 @@ Prerequisites<br>
 * View: vw_spend_dayofweek_customer_tg<br>
 * View: vw_agg_customer_tg_today<br>
 * View: vw_potential_fraud_customer_tg_today
+<p>
+Sample Execution: select * from vw_potential_fraud_customer_tg_today;<p>
+The data set return will include the <br>
+Customer Trunk Group ID<br>
+Trunk Group Name<br>
+Attempts Today<br>
+Typical Spend for this day of the week<br>
+Today's Spend<br>
+Over/Under % - Positive value = % over normal spend. Negative value = % under normal spend.<br>
