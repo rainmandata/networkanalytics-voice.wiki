@@ -12,3 +12,4 @@ Prerequisites<br>
 * Customer CDR feeding into cdr_customer with revenue/spend.<br>
 * At least 7 days if traffic per customer trunk group. (Used to establish baseline)<br>
 * View: vw_daily_spend_customer_tg<br>
+* View: vw_spend_dayofweek_customer_tg
