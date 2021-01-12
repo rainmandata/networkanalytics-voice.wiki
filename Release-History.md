@@ -1,6 +1,7 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
 ### January, 2021
+2021-01-12 - Initial release of the Potential Fraud Report module. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/51)<br>
 2021-01-10 - Initial release of Customer Traffic Profile Monitoring. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/50)<br>
 2021-01-09 - Initial release of Customer Performance Decks feature. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/49)<br>
 2021-01-09 - Initial release of DNIS State aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/48)<br>
