@@ -9,6 +9,6 @@
 <p>
 In the output you can check the over/under and determine what to do. For example, being over by 10% is typically nothing to worry about but a customer that is 30% over could be. When fraudulent activity hits your network, it hits hard and fast. We recommend querying the report throughout the day and taking action when spend spikes.<p>
 Prerequisites<br>
-1. Customer CDR feeding into cdr_customer with revenue/spend.<br>
-1. At least 7 days if traffic per customer trunk group. (Used to establish baseline)<br>
-1. View: vw_daily_spend_customer_tg<br>
+* Customer CDR feeding into cdr_customer with revenue/spend.<br>
+* At least 7 days if traffic per customer trunk group. (Used to establish baseline)<br>
+* View: vw_daily_spend_customer_tg<br>
