@@ -67,3 +67,6 @@ All aggregate data sets have related [views](https://github.com/rainmandata/netw
 **agg_customer_dnisstate_hourly** - This table stores aggregated values per DNIS State broken down by hour. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_dnisstate_hourly.txt)<br>
 **agg_customer_dnisstate_daily** - This table stores aggregated values per DNIS State broken down by day. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_dnisstate_daily.txt)<br>
 ### Carrier Aggregate Tables<br>
+**agg_carrier_network_1min** - This table stores aggregated values of carrier-side CDR, network-wide, broken down per minute. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_carrier_network_1min.txt)<br>
+**agg_carrier_network_hourly** - This table stores aggregated values of carrier-side CDR, network-wide, broken down by hour. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_carrier_network_hourly.txt)<br>
+**agg_carrier_network_daily** - This table stores aggregated values of carrier-side CDR, network-wide, broken down by day. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_carrier_network_daily.txt)<br>
