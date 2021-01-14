@@ -9,7 +9,7 @@ Below is a description of each view in the platform.<p>
 **vw_spend_dayofweek_customer_tg** - This view will return the average spend for each customer trunk group for each day of the week. It is used for trending and by the fraud detection module when comparing normal customer spend on given days of the week.<br>
 **vw_agg_customer_tg_today** - This view will return customer trunk group statistics for today. Well-suited for dashboards.<br>
 **vw_potential_fraud_customer_tg_today** - This view is used to return the current day [potential fraud](https://github.com/rainmandata/networkanalytics-voice/wiki/Potential-Fraud-Reporting) data.<br>
-### Aggregate Views
+### Customer Aggregate Views
 * 1-minute aggregates are ideally suited for NOC graphing and alarms.<br>
 * Hourly aggregates are ideally suited for hourly graphing and trending throughout the day.<br>
 * Daily aggregates are ideally suited for day by day graphing and long-term reporting.<br>
@@ -41,3 +41,7 @@ Below is a description of each view in the platform.<p>
 **vw_agg_customer_dnisstate_1min** - This view will return formatted rows for the DNIS State aggregate, broken down per minute. [View Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/vw_agg_customer_dnisstate_1min.txt) <br>
 **vw_agg_customer_dnisstate_hourly** - This view will return formatted rows for the DNIS State aggregate, broken down per hour. [View Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/vw_agg_customer_dnisstate_hourly.txt) <br>
 **vw_agg_customer_dnisstate_daily** - This view will return formatted rows for the DNIS State aggregate, broken down per day. [View Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/vw_agg_customer_dnisstate_daily.txt) <br>
+### Carrier Aggregate Views
+**vw_agg_carrier_network_1min** - This view will return formatted rows of the carrier-side, network-wide aggregate, broken down per minute. [View Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/vw_agg_carrier_network_1min.txt)<br>
+**vw_agg_carrier_network_hourly** - This view will return formatted rows of the carrier-side, network-wide aggregate, broken down per hour. [View Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/vw_agg_carrier_network_hourly.txt)<br>
+**vw_agg_carrier_network_daily** - This view will return formatted rows of the carrier-side, network-wide aggregate, broken down per day. [View Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/vw_agg_carrier_network_daily.txt)<br>
