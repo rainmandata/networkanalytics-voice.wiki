@@ -24,7 +24,8 @@
 
 ### CDR Tables
 **cdr_customer** - This table is used to bulk ingest customer CDR into the platform. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_cdr_customer.txt)<br>
-### Aggregate Tables<br>
+**cdr_carrier** - This table is used to bulk ingest carrier CDR into the platform. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_cdr_carrier.txt)<br>
+### Customer Aggregate Tables<br>
 Aggregate tables are used to store detailed records as summary aggregates. See [Data Retention](https://github.com/rainmandata/networkanalytics-voice/wiki/Data-Retention) for more details on the flow of data in Rain Man.<p>
 * 1-minute aggregates are ideally suited for NOC graphing and alarms.<br>
 * Hourly aggregates are ideally suited for hourly graphing and trending throughout the day.<br>
@@ -65,3 +66,4 @@ All aggregate data sets have related [views](https://github.com/rainmandata/netw
 **agg_customer_dnisstate_1min** - This table stores aggregated values per DNIS State broken down by minute. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_dnisstate_1min.txt)<br>
 **agg_customer_dnisstate_hourly** - This table stores aggregated values per DNIS State broken down by hour. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_dnisstate_hourly.txt)<br>
 **agg_customer_dnisstate_daily** - This table stores aggregated values per DNIS State broken down by day. [Table Schema](https://github.com/rainmandata/networkanalytics-voice/blob/main/tbl_agg_customer_dnisstate_daily.txt)<br>
+### Carrier Aggregate Tables<br>
