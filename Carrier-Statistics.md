@@ -17,3 +17,23 @@ Related Views: vw_agg_carrier_network_1min / _hourly / _daily<br>
 * All other SIP codes (agg_carrier_network_sipcode_1min / _hourly / _daily)
 * LCR Depth
 <p>
+
+**Per Carrier Trunk Group** - These statistics are primarily used to report on carrier trunk group performance. They are available in per-minute, hourly and daily breakdowns<p>
+Base Tables: agg_carrier_tg_1min / _hourly / _daily<br>
+Related Views: vw_agg_carrier_tg_1min / _hourly / _daily<br>
+* Attempts
+* Completions
+* ASR (Answer Seizure Ratio)
+* Raw Duration
+* Billed Duration
+* ACD/ALOC (Average Call Duration)
+* SDR (Short Duration Ratio)
+* Cost
+* 404%
+* 486%
+* 487%
+* All other SIP codes
+* LCR Depth
+* Capacity Limitation
+* Ring Time
+<p>
