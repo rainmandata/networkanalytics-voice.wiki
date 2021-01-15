@@ -37,3 +37,24 @@ Related Views: vw_agg_carrier_tg_1min / _hourly / _daily<br>
 * Capacity Limitation
 * Ring Time
 <p>
+**Per Carrier/Customer Trunk Group** - These statistics are primarily used to report on carrier vs. customer trunk group performance. Meaning, how well a carrier trunk group is performing with a particular customer trunk group's traffic. They are available in per-minute, hourly and daily breakdowns<p>
+Base Tables: agg_carrier_customer_tg_1min / _hourly / _daily<br>
+Related Views: vw_agg_carrier_customer_tg_1min / _hourly / _daily<br>
+* Carrier Trunk Group
+* Customer Trunk Group
+* Attempts
+* Completions
+* ASR (Answer Seizure Ratio)
+* Raw Duration
+* Billed Duration
+* ACD/ALOC (Average Call Duration)
+* SDR (Short Duration Ratio)
+* Cost
+* 404%
+* 486%
+* 487%
+* All other SIP codes
+* LCR Depth
+* Capacity Limitation
+* Ring Time
+<p>
