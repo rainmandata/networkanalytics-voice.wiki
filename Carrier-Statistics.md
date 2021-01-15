@@ -36,7 +36,7 @@ Related Views: vw_agg_carrier_tg_1min / _hourly / _daily<br>
 * LCR Depth
 * Capacity Limitation
 * Ring Time
-<p>
+<p><br>
 **Per Carrier/Customer Trunk Group** - These statistics are primarily used to report on carrier to customer trunk group performance. Meaning, how well a carrier trunk group is performing with a particular customer trunk group's traffic. They are available in per-minute, hourly and daily breakdowns<p>
 Base Tables: agg_carrier_customer_tg_1min / _hourly / _daily<br>
 Related Views: vw_agg_carrier_customer_tg_1min / _hourly / _daily<br>
