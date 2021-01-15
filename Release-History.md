@@ -1,6 +1,7 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
 ### January, 2021
+2021-01-15 - Initial release of Carrier SIP Code aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/54)<br>
 2021-01-14 - Initial release of Carrier Network aggregates views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/53)<br>
 2021-01-14 - Initial release of Carrier Network-wide aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/52)<br>
 2021-01-12 - Initial release of the Potential Fraud Report module. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/51)<br>
