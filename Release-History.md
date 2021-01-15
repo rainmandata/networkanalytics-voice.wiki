@@ -1,6 +1,7 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
 ### January, 2021
+2021-01-15 - Initial release of Carrier/Customer Performance aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/57)<br>
 2021-01-15 - Initial release of Carrier Trunk Group aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/56)<br>
 2021-01-15 - Initial release of Carrier Trunk Group aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/55)<br>
 2021-01-15 - Initial release of Carrier SIP Code aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/54)<br>
