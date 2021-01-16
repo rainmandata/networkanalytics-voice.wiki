@@ -1,6 +1,7 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
 ### January, 2021
+2021-01-16 - Initial release of Carrier Media IP aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/59)<br>
 2021-01-15 - Initial release of Carrier/Customer Performance aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/58)<br>
 2021-01-15 - Initial release of Carrier/Customer Performance aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/57)<br>
 2021-01-15 - Initial release of Carrier Trunk Group aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/56)<br>
