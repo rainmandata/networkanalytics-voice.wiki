@@ -57,7 +57,6 @@ Related Views: vw_agg_carrier_customer_tg_1min / _hourly / _daily<br>
 * LCR Depth
 * Capacity Limitation
 * Ring Time
-<p>
 **Carrier Media IP** - These statistics breakdown performance by carrier media IP and are used to detect FAS, media blocking and other abnormal carrier behavior. They are available in per-minute, hourly and daily breakdowns.<p>
 Base Tables: agg_carrier_mediaip_1min / _hourly / _daily<br>
 Related Views: vw_agg_carrier_mediaip_1min / _hourly / _daily<br>
