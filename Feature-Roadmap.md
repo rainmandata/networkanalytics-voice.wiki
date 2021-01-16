@@ -15,4 +15,5 @@ This page is a list of features we think are cool and intend to develop. Feature
 **DID Management**<p>
 **CDR Archive**<p>
 **ANI Blocker Detection** - Like a radar detector detector.<p>
+**Termination Media IP Block Detection**<p>
 **MOS Scores**<p>
