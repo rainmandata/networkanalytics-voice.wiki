@@ -58,6 +58,16 @@ Related Views: vw_agg_carrier_customer_tg_1min / _hourly / _daily<br>
 * Capacity Limitation
 * Ring Time
 
+**Carrier Signal IP** - These statistics break down performance by carrier signal IP and are used to detect configuration mismatches or abnormal carrier behavior. They are available in per-minute, hourly and daily breakdowns.<p>
+Base Tables: agg_carrier_signalip_1min / _hourly / _daily<br>
+Related Views: vw_agg_carrier_signalip_1min / _hourly / _daily<br>
+* Attempts
+* Completions
+* ASR (Answer Seizure Ratio)
+* Raw Duration
+* ACD/ALOC (Average Call Duration)
+* SDR (Short Duration Ratio/Percentage)
+
 **Carrier Media IP** - These statistics break down performance by carrier media IP and are used to detect FAS, media blocking and other abnormal carrier behavior. They are available in per-minute, hourly and daily breakdowns.<p>
 Base Tables: agg_carrier_mediaip_1min / _hourly / _daily<br>
 Related Views: vw_agg_carrier_mediaip_1min / _hourly / _daily<br>
