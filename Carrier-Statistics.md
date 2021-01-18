@@ -77,3 +77,12 @@ Related Views: vw_agg_carrier_mediaip_1min / _hourly / _daily<br>
 * Raw Duration
 * ACD/ALOC (Average Call Duration)
 * SDR (Short Duration Ratio/Percentage)
+**Per Customer Trunk Group / Routing Prefix**<br>
+This aggregate helps us diagnose the performance of each routing prefix so we can customize the carrier's deck for optimal completion and make the most use of the capacity allocated to you.<p>
+Base Tables: agg_carrier_tg_routingprefix_1min / _hourly / _daily<br>
+Related Views: vw_agg_carrier_tg_routingprefix_1min / _hourly / _daily<br>
+* Attempts
+* Completions
+* ASR (Answer Seizure Ratio)
+* LCR Depth
+<p>
