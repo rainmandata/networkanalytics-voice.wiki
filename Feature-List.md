@@ -2,7 +2,7 @@
 [Customer Statistics and Reporting](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Statistics) - Generate real-time, dashboard and historical reporting for your customers. <p>
 [Fraud Detection Reporting](https://github.com/rainmandata/networkanalytics-voice/wiki/Potential-Fraud-Reporting) - This module will identify customer spend patterns that indicate potential fraud. <p>
 [Customer Provisioning](https://github.com/rainmandata/networkanalytics-voice/wiki/Build-a-Customer) - Store customer and provisioning information in a centralized location. <p>
-**Customer Dashboards** - Consume real-time performance data for customer dashboards and alarms. [More Information](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Statistics)<p>
+[Customer Dashboards](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Statistics) - Consume real-time performance data for customer dashboards and alarms. <p>
 **Customer Routing Profiles**<p>
 **Customer Rates** - Store customer rates by prefix/jurisdiction and produce data sets suitable for storage in cache servers. (REDIS, etc)<p>
 **Carrier Provisioning** - Store carrier and provisioning information in a centralized location. [Build a Carrier](https://github.com/rainmandata/networkanalytics-voice/wiki/Build-a-Carrier)<p>
