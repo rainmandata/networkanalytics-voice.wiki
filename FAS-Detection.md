@@ -8,6 +8,7 @@ Most FAS detectors on the market today work by calling specific preprogrammed nu
 Detecting FAS in this method works perfectly well but requires thousands of sample calls in order to do its job. Our method is somewhat different. We analyze the behavior of your carriers in order to detect patterns that look like FAS. We're not suggesting our method is better. We are suggesting supplementing your existing FAS detection with our method. You've already got your carrier CDR in Rain Man. Might as well make as much use of it as possible.<p>
 Prerequisites<br>
 * Carrier-side CDR fed into Rain Man.
+* Function: fnfas_detection()
 <p>
 Sample Execution: <p>
 Executing this function will return a list of carrier trunk groups and IPs that are exhibiting behavior consistent with FAS. It does mean it for sure is FAS, it means it looks like it. A good way to help confirm any suspicion is to lookup the IPs returned to see what data center they are in. Some little-known data center in some far off land is almost always a FAS box.<p>
