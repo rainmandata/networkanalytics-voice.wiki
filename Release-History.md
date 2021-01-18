@@ -1,6 +1,7 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
 ### January, 2021
+2021-01-18 - Initial release of Carrier Routing Prefix aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/63)<br>
 2021-01-17 - Initial release of Carrier Signal IP aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/62)<br>
 2021-01-17 - Initial release of Carrier Signal IP aggregates. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/61)<br>
 2021-01-16 - Initial release of Carrier Media IP aggregate views. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/60)<br>
