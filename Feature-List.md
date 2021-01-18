@@ -5,6 +5,6 @@
 [Customer Dashboards](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Statistics) - Consume real-time performance data for customer dashboards and alarms. <p>
 **Customer Routing Profiles**<p>
 **Customer Rates** - Store customer rates by prefix/jurisdiction and produce data sets suitable for storage in cache servers. (REDIS, etc)<p>
-**[Carrier Provisioning](https://github.com/rainmandata/networkanalytics-voice/wiki/Build-a-Carrier)** - Store carrier and provisioning information in a centralized location. <p>
+[Carrier Provisioning](https://github.com/rainmandata/networkanalytics-voice/wiki/Build-a-Carrier) - Store carrier and provisioning information in a centralized location. <p>
 [Customer Performance Decks](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Performance-Decks) - Detect codes/juris in the customer deck that don't perform well and optimize the deck accordingly. <p>
 **Customer Balance Monitoring** - Rain Man is certainly not a billing system by any stretch but it can calculate customer CDR about as quickly as you can feed it in making it capable of monitoring customer balances. [More Information](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Balance-Monitoring-Module)<p>
