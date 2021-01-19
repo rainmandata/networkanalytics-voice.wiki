@@ -2,6 +2,7 @@ If you serve purely a retail market then you likely don't sweat 404/Disconnected
 Enter Rain Man. This is another one of those classic scenarios where your CDR has valuable data in it so let's use it. Rain Man provides the ability to designate which of your carrier trunk groups is considered a trusted source for 404s. As carrier CDR come in, if 404s are detected from trusted carriers then we add that number to a list and put an expiry date on it. Once the date expires it falls off the list.<p>
 This list is intended to act as a filter before your attempts go out the door to your carriers. Rain Man maintains the list automatically and you can scrub against it. For high-CPS environments, we recommend loading the list into a cache server for quick dipping.<p>
 **Prerequisites**<br>
+Table: trunk_groups_carrier - Set trusted_404 column to 1/true for carriers you want to source 404s from.<br>
 Table: cdr_carrier<br>
 Function: fnprocess_cdr_carrier()<br>
 Table: disc_numbers<br>
