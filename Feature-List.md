@@ -4,6 +4,7 @@
 [Customer Provisioning](https://github.com/rainmandata/networkanalytics-voice/wiki/Build-a-Customer) - Store customer and provisioning information in a centralized location. <p>
 [Customer Dashboards](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Statistics) - Consume real-time performance data for customer dashboards and alarms. <p>
 [FAS Detection](https://github.com/rainmandata/networkanalytics-voice/wiki/FAS-Detection) - Is a carrier's ASR a little too good? Are customers complaining about connected calls with no one of the other end? You might have a little FAS on your network. We can help you find it.<p>
+[Disconnected Number Detection](https://github.com/rainmandata/networkanalytics-voice/wiki/Disconnected-Number-Detection) - Use your own data to create a 404 pre-filter for each scrubbing.<p>
 **Customer Routing Profiles**<p>
 **Customer Rates** - Store customer rates by prefix/jurisdiction and produce data sets suitable for storage in cache servers. (REDIS, etc)<p>
 [Carrier Provisioning](https://github.com/rainmandata/networkanalytics-voice/wiki/Build-a-Carrier) - Store carrier and provisioning information in a centralized location. <p>
