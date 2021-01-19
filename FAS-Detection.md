@@ -10,6 +10,6 @@ Prerequisites<br>
 * Carrier-side CDR fed into Rain Man.<br>
 * Function: fnfas_detection()
 <p>
-Sample Execution: <p>
-Executing this function will return a list of carrier trunk groups and IPs that are exhibiting behavior consistent with FAS. It does mean it for sure is FAS, it means it looks like it. A good way to help confirm any suspicion is to lookup the IPs returned to see what data center they are in. Some little-known data center in some far off land is almost always a FAS box.<p>
+Sample Execution: select * from fnfas_detection('2021-01-01', '2021-01-01 12:00:00');<p>
+Executing this function will return a list of carrier trunk groups and IPs that are exhibiting behavior consistent with FAS. It does not mean it for sure is FAS, it means it looks like it. A good way to help confirm any suspicion is to lookup the IPs returned to see what data center they are in. Some little-known data center in some far off land is almost always a FAS box.<p>
 If we find something we will even tell you how many minutes were involved and how much you spent on fake audio.
