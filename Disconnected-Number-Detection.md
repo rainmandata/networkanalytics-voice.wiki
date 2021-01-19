@@ -1,0 +1,1 @@
+If you serve purely a retail market then you likely don't sweat 404/Disconnected Numbers too much but if you're serving the wholesale market you likely sweat them plenty. Sending attempts that result in 404s off to your quality carriers in any significant volume is a great way to not have any quality carriers.<p>
