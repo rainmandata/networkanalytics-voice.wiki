@@ -16,3 +16,4 @@ This page is a list of features we think are cool and intend to develop. Feature
 **ANI Blocker Detection** - Like a radar detector detector.<p>
 **Termination Media IP Block Detection**<p>
 **MOS Scores**<p>
+**LCR Report** - See where all your carriers stack up for every code in your network.<p>
