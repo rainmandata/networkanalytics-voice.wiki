@@ -9,7 +9,6 @@ This page is a list of features we think are cool and intend to develop. Feature
 **RVM (Ringless VoiceMail) Detection** - Ringless VoiceMail is not always desirable and someone might be sneaking it onto your nice, clean route. This module will help detect the presence of RVM being mixed into the traffic customers are sending.<p>
 **Time-series Partitioning** - This will provide more efficient data archival.<p>
 **Performance-based Carrier Decks** - Detect codes/juris in the carrier deck that don't perform well and optimize the deck accordingly. No sense in burning off valuable carrier capacity to codes/juris they don't perform well on.<p>
-**404/Disconnected Number Detection** - Detect disconnected numbers in CDR and use to create a bad number record set for pre-filtering. Specify the number of days a disconnected number should remain in the record set.<p>
 **Recommendations** - This module will look for common network issues we encounter and display the issue and recommendations.<p>
 **DID Management**<p>
 **CDR Archive**<p>
