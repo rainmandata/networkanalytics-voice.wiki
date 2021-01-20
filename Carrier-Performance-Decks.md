@@ -7,9 +7,9 @@ Table: decks_apply_carrier - Carrier trunk group must have a deck assigned to it
 View: vw_current_tg_deck_carrier<br>
 Table: deck_term_prefix_carrier - carrier trunk group needs its deck loaded.
 <p>
-The process itself is simple.
-1. Execute the function for a given carrier trunk group and date range. We recommend 5 business days.
-1. Review the performance metrics returned and decide what prefixes to remove from the carrier deck.
-1. Pull the prefixes you decide are below acceptable performance levels and load the pruned deck into your routing engine.<br><br>
+The process itself is simple.<br>
+Execute the function for a given carrier trunk group and date range. We recommend 5 business days or more.<br>
+Review the performance metrics returned and decide what prefixes to remove from the carrier deck.<br>
+Pull the prefixes you decide are below acceptable performance levels and load the pruned deck into your routing engine.<br><br>
 When you carrier sends you a fresh deck at some later date, load the entire deck into your routing. Their new pricing might allow them to perform differently per prefix which would make our prior analysis irrelevant. Let their new deck cook for a few days and run our Carrier Performance Deck report again.<p>
 Quality carrier capacity is valuable. Let's make the best use of it we can.<p>
