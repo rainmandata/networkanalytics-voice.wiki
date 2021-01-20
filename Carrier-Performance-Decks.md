@@ -1,1 +1,3 @@
 "We have tons of capacity available on every code in our network any time of day!" - Said almost all carriers.<p>
+If this were true, most carriers would be out of business. Having capacity laying around, doing nothing, wide open all the time would be expensive overhead. Carriers need their networks as full as possible as many hours of the day as possible.<p>
+Most of the folks making the statement of never-ending capacity aren't being malicious. They probably are not the Network Engineers so they don't know that there are bottlenecks on their network.
