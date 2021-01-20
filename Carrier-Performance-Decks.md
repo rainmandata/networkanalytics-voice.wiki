@@ -4,6 +4,6 @@ Most of the folks making the statement of never-ending capacity aren't being mal
 The process itself is simple.
 1. Execute the function below for a given carrier trunk group and date range. We recommend 5 business days.
 1. Review the performance metrics returned and decide what prefixes to remove from the carrier deck.
-1. Pull the prefixes you decide are below acceptable performance levels and load the pruned deck into your routing engine.<p>
+1. Pull the prefixes you decide are below acceptable performance levels and load the pruned deck into your routing engine.<br>
 When you carrier sends you a fresh deck at some later date, load the entire deck. Their new pricing might allow them to perform differently per prefix. Let their new deck cook for a few days and run our Carrier Performance Deck report again.<p>
 Quality carrier capacity is valuable. Let's make the best use of it we can.<p>
