@@ -6,7 +6,8 @@ Table: cdr_carrier - Ingest of carrier CDR as defined in the [data flow](https:/
 Table: decks_apply_carrier - Carrier trunk group must have a deck assigned to it.<br>
 View: vw_current_tg_deck_carrier<br>
 Table: deck_term_prefix_carrier - carrier trunk group needs its deck loaded.<br>
-Function: fnanalyze_deck_perf_carrier()
+Function: fnanalyze_deck_perf_carrier()<p>
+Sample Execution: select * from fnanalyze_deck_perf_carrier('123', '2021-01-01', '2021-12-31');
 <p>
 The process itself is simple.<br>
 1. Execute the function for a given carrier trunk group and date range. We recommend 5 business days or more.<br>
