@@ -7,3 +7,4 @@ The process itself is simple.
 1. Pull the prefixes you decide are below acceptable performance levels and load the pruned deck into your routing engine.<br><br>
 When you carrier sends you a fresh deck at some later date, load the entire deck. Their new pricing might allow them to perform differently per prefix. Let their new deck cook for a few days and run our Carrier Performance Deck report again.<p>
 Quality carrier capacity is valuable. Let's make the best use of it we can.<p>
+**Prerequisites**<br>
