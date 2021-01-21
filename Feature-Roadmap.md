@@ -9,7 +9,7 @@ This page is a list of features we think are cool and intend to develop. Feature
 
 **LO/TFO Jurisdictions** - Support for Local Origination and Toll-free Origination jurisdictions.<p>
 **RVM (Ringless VoiceMail) Detection** - Ringless VoiceMail is not always desirable and someone might be sneaking it onto your nice, clean route. This module will help detect the presence of RVM being mixed into the traffic customers are sending.<p>
-**Time-series Partitioning** - This will provide more efficient data archival.<p>
+**Time-series Partitioning** - This will provide more efficient data archival and [data retention](https://github.com/rainmandata/networkanalytics-voice/wiki/Data-Retention).<p>
 **Recommendations** - This module will look for common network issues we encounter and display the issue and recommendations.<p>
 **DID Management**<p>
 **CDR Archive**<p>
