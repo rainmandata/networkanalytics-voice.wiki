@@ -1,0 +1,1 @@
+Have you ever looked at your carrier stats mid-morning and all looked good but then looked at them mid-afternoon and one or more of your carriers performance had nose-dived? This is not uncommon in a high-CPS environment.
