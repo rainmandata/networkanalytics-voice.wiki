@@ -6,7 +6,7 @@ This is easily detectable in our Performance vs. Capacity report. It calculates 
 When you run the report you choose the carrier trunk group and a period (to the second) to report on. We will return date/time, CPS and ASR per second. Plotted on a graph what you generally see is that as the day goes on, CPS increases and ASR goes down. Using this data you can contact your carrier and show them both the times of day the problem occurs and what CPS threshold triggers degraded performance. They should be able to take this information and resolve the issue.<p>
 **Prerequisites**<br>
 Table: cdr_carrier - Ingest carrier CDR as defined in the [data flow](https://github.com/rainmandata/networkanalytics-voice/wiki/Data-Flow).<br>
-Table: deck_term_prefix_carrier - carrier trunk group needs its deck loaded.<br>
+Table: agg_carrier_tg_1sec - This is populated when cdr_carrier is processed.<br>
 Function: fnanalyze_deck_perf_carrier()<p>
 Sample Execution: select * from fnanalyze_deck_perf_carrier('123', '2021-01-01', '2021-12-31');
 <p>
