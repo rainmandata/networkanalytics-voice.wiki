@@ -1,1 +1,5 @@
-Have you ever looked at your carrier stats mid-morning and all looked good but then looked at them mid-afternoon and one or more of your carriers performance had nose-dived? This is not uncommon in a high-CPS environment.
+Have you ever looked at your carrier stats mid-morning and all looked good but then looked at them mid-afternoon and one or more of your carriers performance had nose-dived? This is not uncommon in a high-CPS environment.<p>
+There are a couple of main reasons why you might see this.<br>
+1. You're sending more ports or CPS than the carrier has allocated you therefore when the day heats their network starts to block the excess.<br>
+2. They don't have nearly as much back-end capacity as they need so during the day you wind up in an over-subscription situation.<p>
+This is easily detectable in our Performance vs. Capacity report. It calculates your carrier's performance relative to the capacity you're using. e.g at 10:00 AM when you're using 100 CPS the performance is fine but at 1:00 PM when you're sending 1,000 CPS, performance falls to the floor.
