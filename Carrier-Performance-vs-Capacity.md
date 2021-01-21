@@ -8,5 +8,5 @@ When you run the report you choose the carrier trunk group and a period (to the 
 Table: cdr_carrier - Ingest carrier CDR as defined in the [data flow](https://github.com/rainmandata/networkanalytics-voice/wiki/Data-Flow).<br>
 Table: agg_carrier_tg_1sec - This is populated when cdr_carrier is processed.<br>
 Function: fnanalyze_capacity_perf_carrier()<p>
-Sample Execution: select * from fnanalyze_capacity_perf_carrier('37', '2021-01-01 10:00:00', '2021-01-01 17:00:00');
+Sample Execution: select * from fnanalyze_capacity_perf_carrier('123', '2021-01-01 10:00:00', '2021-01-01 17:00:00');
 <p>
