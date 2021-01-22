@@ -1,0 +1,2 @@
+So a year ago you signed up with a new carrier, they provisioned service for you and provided 5 trunks/IPs to signal to. You checked the trunk group stats during interop. Overall everything looked fine. You slip them into production and off you go!<p>
+But guess what, either you or possibly them, fat-fingered the configuration on 1 of those trunks and it is performing horribly compared to the rest but no one noticed because most people look at trunk group performance statistics, not trunk statistics relative to the trunk group.<p>
