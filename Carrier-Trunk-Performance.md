@@ -5,4 +5,5 @@ When you run our Carrier Trunk Performance report will return the performance of
 **Prerequisites**<br>
 Table: cdr_carrier - Ingest carrier CDR as defined in the [data flow](https://github.com/rainmandata/networkanalytics-voice/wiki/Data-Flow).<br>
 Table: agg_carrier_signalip_daily<br>
+Table: trunk_groups_carrier<br>
 Sample Execution:
