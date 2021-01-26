@@ -3,4 +3,5 @@ But guess what, either you or possibly them, fat-fingered the configuration on 1
 Our Carrier Trunk Performance report measure the performance of each trunk in a trunk group and then compares it to the overall trunk group performance and identifies trunks that are performing materially different than the others in the trunk group.<p>
 When you run our Carrier Trunk Performance report will return the performance of all trunks with statistics relative to their trunk group and on over/under to easily identify trunks that are not performing up to snuff.<p>
 **Prerequisites**<br>
+Table: cdr_carrier - Ingest carrier CDR as defined in the [data flow](https://github.com/rainmandata/networkanalytics-voice/wiki/Data-Flow).<br>
 Sample Execution:
