@@ -7,4 +7,4 @@ Table: cdr_carrier - Ingest carrier CDR as defined in the [data flow](https://gi
 Table: agg_carrier_signalip_daily<br>
 Table: trunk_groups_carrier<br>
 Function: fnanalyze_trunk_perf_carrier()<p>
-Sample Execution:
+Sample Execution: select * from fnanalyze_trunk_perf_carrier('2021-01-01 13:00:00', '2021-01-01 22:00:00');
