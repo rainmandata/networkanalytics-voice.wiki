@@ -4,4 +4,5 @@ Our Carrier Trunk Performance report measure the performance of each trunk in a 
 When you run our Carrier Trunk Performance report will return the performance of all trunks with statistics relative to their trunk group and on over/under to easily identify trunks that are not performing up to snuff.<p>
 **Prerequisites**<br>
 Table: cdr_carrier - Ingest carrier CDR as defined in the [data flow](https://github.com/rainmandata/networkanalytics-voice/wiki/Data-Flow).<br>
+Table: agg_carrier_signalip_daily<br>
 Sample Execution:
