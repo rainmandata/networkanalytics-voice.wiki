@@ -1,6 +1,7 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
 ### January, 2021
+2021-01-31 - Initial release of Carrier Trunk Performance Comparison. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/69)<br>
 2021-01-21 - Initial release of Carrier Performance vs. Capacity report. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/68)<br>
 2021-01-20 - Initial release of Carrier Performance Decks. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/67)<br>
 2021-01-19 - Initial release of Disconnected Number (404) Detection. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/66)<br>
