@@ -3,6 +3,7 @@ This page is a list of features we think are cool and intend to develop. Feature
 **Super-slick Dashboard** - As it turns out, programmers that can develop truly nice graphical dashboards are rare and super-expensive to hire. Rain Man is currently an unfunded project so the initial release will just be using a hosted graphical/charting service. Stay-tuned for updates on this. [Interim Options](https://github.com/rainmandata/networkanalytics-voice/wiki/User-Interface)<p>
 **AWS Deployment** - Our current version is self-hosted. Meaning you would deploy your own Postgres instance and deploy Rain Man to it. Once development slows down a bit we will create a ready to go AWS deployment so you can get up an running in a couple of minutes.<p>
 **Carrier Performance By Trunk/IP**<p>
+**Weighted Target File**<p>
 **Traffic Loss Alarm** - Receive alarms if a customer's traffic drops off.<p>
 
 **Capacity Graphing** - Addition of CPS and Port graphing network-wide, by switch, by customer, by customer trunk group, by customer trunk, by vendor, by vendor trunk group and by vendor trunk.<p>
