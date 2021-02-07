@@ -7,5 +7,9 @@ Minutes<br>
 Total Spent<br>
 Lowest Connected Rate<br>
 Average Connected Rate<p>
-Dependencies:<br>
-Sample Execution: select * from fnweighted_targets('2021-01-01', '2021-01-31 23:59:59');<p>
+**Prerequisites**<br>
+Table: cdr_carrier - Ingest carrier CDR as defined in the [data flow](https://github.com/rainmandata/networkanalytics-voice/wiki/Data-Flow).<br>
+Table: agg_carrier_tg_routingprefix_daily - This is populated when cdr_carrier is processed.<br>
+Function: fnweighted_targets()<p>
+Sample Execution: select * from fnweighted_targets('2021-01-01', '2021-01-31 23:59:59');
+
