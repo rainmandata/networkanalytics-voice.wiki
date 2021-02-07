@@ -4,6 +4,7 @@ Code/Prefix<br>
 Attempts<br>
 Completions<br>
 Minutes<br>
+Total Spent<br>
 Lowest Connected Rate<br>
 Average Connected Rate<p>
 Dependencies:<br>
