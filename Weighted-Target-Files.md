@@ -1,0 +1,1 @@
+Weighted target files are pretty handy when you're shopping around for new carriers. Weighted target files use historical CDR to produce a report that identifies minutes and rates for every destination you call over a given time period.<p>
