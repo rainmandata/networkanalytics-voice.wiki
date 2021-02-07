@@ -1,5 +1,7 @@
 Below is a list of new feature deployments in reverse-chronological order.<p>
 
+### February, 2021
+2021-02-07 - Initial release of Weighted Target File feature. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/70)<br>
 ### January, 2021
 2021-01-31 - Initial release of Carrier Trunk Performance Comparison. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/69)<br>
 2021-01-21 - Initial release of Carrier Performance vs. Capacity report. [Pull Request](https://github.com/rainmandata/networkanalytics-voice/pull/68)<br>
