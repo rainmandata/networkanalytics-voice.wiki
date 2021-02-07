@@ -8,4 +8,4 @@ Total Spent<br>
 Lowest Connected Rate<br>
 Average Connected Rate<p>
 Dependencies:<br>
-Sample Execution:<p>
+Sample Execution: select * from fnweighted_targets('2021-01-01', '2021-01-31 23:59:59');<p>
