@@ -6,7 +6,7 @@ Rain Man is a Postgres-based analytics engine that ingests raw CDR to produce me
 [Data Flow](https://github.com/rainmandata/networkanalytics-voice/wiki/Data-Flow)<br>
 [Feature List](https://github.com/rainmandata/networkanalytics-voice/wiki/Feature-List)<br>
 [Customer Statistics](https://github.com/rainmandata/networkanalytics-voice/wiki/Customer-Statistics)<br>
-Carrier Statistics - Will be released February, 2021<br>
+[Carrier Statistics](https://github.com/rainmandata/networkanalytics-voice/wiki/Carrier-Statistics)<br>
 [Feature Roadmap](https://github.com/rainmandata/networkanalytics-voice/wiki/Feature-Roadmap)<br>
 [User Interface](https://github.com/rainmandata/networkanalytics-voice/wiki/User-Interface)<br>
 [Installation](https://github.com/rainmandata/networkanalytics-voice/wiki/Installation)<br>
